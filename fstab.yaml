@@ -1,5 +1,2 @@
 mountpoints:
-  /:
-    url: "https://author-p149251-e1522049.adobeaemcloud.com/bin/franklin.delivery/Shaik-Tajuddin/wknd-eds/main"
-    type: "markup"
-    suffix: ".html"
+  /: http://localhost:4502/bin/aem-eds-modernizer/eds-delivery
