@@ -16,7 +16,9 @@
       "cards",
       "columns",
       "fragment",
-      "experiencefragment"
+      "experiencefragment",
+      "container",
+      "page"
     ]
   },
   {
@@ -41,7 +43,15 @@
     ]
   },
   {
+    "id": "container",
+    "components": []
+  },
+  {
     "id": "experiencefragment",
+    "components": []
+  },
+  {
+    "id": "page",
     "components": []
   },
   {

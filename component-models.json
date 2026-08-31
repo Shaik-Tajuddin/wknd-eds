@@ -180,6 +180,37 @@
     ]
   },
   {
+    "id": "container",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-container",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "text",
+        "name": "layout",
+        "label": "Layout"
+      }
+    ]
+  },
+  {
     "id": "experiencefragment",
     "fields": [
       {
@@ -243,6 +274,42 @@
         "value": "",
         "label": "Text",
         "valueType": "string"
+      }
+    ]
+  },
+  {
+    "id": "page",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-page",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "richtext",
+        "name": "jcr:title",
+        "label": "Jcr:title"
+      },
+      {
+        "component": "richtext",
+        "name": "jcr:description",
+        "label": "Jcr:description"
       }
     ]
   },
