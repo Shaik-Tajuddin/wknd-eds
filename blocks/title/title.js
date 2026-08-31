@@ -12,7 +12,7 @@ import {
 /**
  * Row layout parsed from JCR component schema:
  * 0: id
- * 1: jcrTitle
+ * 1: jcr:title
  * 2: type
  */
 function extractConfig(block) {
@@ -31,7 +31,7 @@ function buildBlock(block, config) {
 
   if (config.jcrTitle) {
     const divEl = document.createElement('div');
-    divEl.classList.add('title-jcrTitle');
+    divEl.classList.add('title-jcrtitle');
     divEl.innerHTML = config.jcrTitle;
     inner.appendChild(divEl);
   }
