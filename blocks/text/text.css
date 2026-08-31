@@ -2,7 +2,7 @@
 .text {
   display: block;
   padding: var(--space-s, 16px);
-  background: var(--color-base-background, #ffffff);
+  background: var(--color-base-background, #fff);
   color: var(--color-base-text, #1e293b);
   border-radius: 8px;
 }
@@ -49,6 +49,7 @@
 .text.text-align-center {
   text-align: center;
 }
+
 .text.text-align-center .text-cta {
   display: flex;
   justify-content: center;
@@ -57,6 +58,7 @@
 .text.text-align-right {
   text-align: right;
 }
+
 .text.text-align-right .text-cta {
   display: flex;
   justify-content: flex-end;
@@ -64,10 +66,10 @@
 
 .text.text-tone-emphasis {
   background-color: var(--color-surface-emphasis, #f0f9ff);
-  border: 1px solid rgba(56, 189, 248, 0.35);
+  border: 1px solid rgb(56 189 248 / 35%);
 }
 
-@media (min-width: 768px) {
+@media (width >= 768px) {
   .text {
     padding: var(--space-m, 24px);
   }
@@ -81,6 +83,6 @@
 
 @media print {
   .text {
-    page-break-inside: avoid;
+    break-inside: avoid;
   }
 }
