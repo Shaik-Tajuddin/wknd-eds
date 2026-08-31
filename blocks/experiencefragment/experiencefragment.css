@@ -2,7 +2,7 @@
 .experiencefragment {
   display: block;
   padding: var(--space-s, 16px);
-  background: var(--color-base-background, #ffffff);
+  background: var(--color-base-background, #fff);
   color: var(--color-base-text, #1e293b);
   border-radius: 8px;
 }
@@ -49,6 +49,7 @@
 .experiencefragment.experiencefragment-align-center {
   text-align: center;
 }
+
 .experiencefragment.experiencefragment-align-center .experiencefragment-cta {
   display: flex;
   justify-content: center;
@@ -57,6 +58,7 @@
 .experiencefragment.experiencefragment-align-right {
   text-align: right;
 }
+
 .experiencefragment.experiencefragment-align-right .experiencefragment-cta {
   display: flex;
   justify-content: flex-end;
@@ -64,10 +66,10 @@
 
 .experiencefragment.experiencefragment-tone-emphasis {
   background-color: var(--color-surface-emphasis, #f0f9ff);
-  border: 1px solid rgba(56, 189, 248, 0.35);
+  border: 1px solid rgb(56 189 248 / 35%);
 }
 
-@media (min-width: 768px) {
+@media (width >= 768px) {
   .experiencefragment {
     padding: var(--space-m, 24px);
   }
@@ -81,6 +83,6 @@
 
 @media print {
   .experiencefragment {
-    page-break-inside: avoid;
+    break-inside: avoid;
   }
 }
