@@ -1,0 +1,36 @@
+name: modernizer-npm
+on:
+  workflow_dispatch:
+    inputs:
+      command:
+        description: npm script to run (lint or build:json)
+        required: true
+        default: lint
+permissions:
+  contents: write
+  actions: read
+jobs:
+  npm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - name: Install
+        run: npm ci --legacy-peer-deps || npm install --legacy-peer-deps
+      - name: Run npm script
+        run: npm run "${{ github.event.inputs.command }}"
+      - name: Commit build:json output
+        if: github.event.inputs.command == 'build:json'
+        run: |
+          git config user.name "aem-eds-modernizer"
+          git config user.email "modernizer@users.noreply.github.com"
+          git add component-models.json component-definition.json component-filters.json || true
+          if git diff --staged --quiet; then
+            echo "No component JSON changes to commit."
+          else
+            git commit -m "chore: regenerate component JSON (build:json)"
+            git push
+          fi
