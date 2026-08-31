@@ -39,7 +39,7 @@ function buildBlock(block, config) {
   config.mainEl = inner;
 }
 
-function appendEvents(config) {
+function appendEvents() {
 }
 
 export default async function decorate(block) {
