@@ -2,6 +2,7 @@ import {
   checkAndHandleNestedBlocks,
   replaceBlockRowsPreservingNestedBlocks,
   getTextFromRow,
+  getHtmlFromRow,
   coerceAuthorClasses,
   escapeHtml,
   escapeHtmlAttribute,

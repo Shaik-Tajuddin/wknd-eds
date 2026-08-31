@@ -12,7 +12,7 @@ import {
 /**
  * Row layout parsed from JCR component schema:
  * 0: id
- * 1: jcrTitle
+ * 1: jcr:title
  * 2: type
  */
 function extractConfig(block) {
