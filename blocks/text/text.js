@@ -49,7 +49,6 @@ function buildBlock(block, config) {
 }
 
 function appendEvents(config) {
-  if (!config?.mainEl) return;
 }
 
 export default async function decorate(block) {
