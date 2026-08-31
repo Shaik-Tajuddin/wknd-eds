@@ -1,0 +1,57 @@
+.page {
+  margin: 28px auto;
+  max-width: 1200px;
+  padding: 0 16px;
+}
+
+.page .page-inner {
+  background: #fff;
+  border-radius: 10px;
+  padding: 24px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 5%);
+}
+
+.page .page-title h2 {
+  margin: 0 0 10px;
+  font-size: 1.6rem;
+  color: #0f172a;
+}
+
+.page .page-text p {
+  color: #475569;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.page .page-cta {
+  margin-top: 16px;
+}
+
+.page .page-cta a.brand-cta {
+  display: inline-block;
+  background: #f97316;
+  color: #fff;
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.page.page-align-center {
+  text-align: center;
+}
+
+.page.page-tone-emphasis .page-inner {
+  background: #0f172a;
+  color: #fff;
+  border-color: #334155;
+}
+
+.page.page-tone-emphasis .page-title h2 {
+  color: #fff;
+}
+
+.page.page-tone-emphasis .page-text p {
+  color: #cbd5e1;
+}
