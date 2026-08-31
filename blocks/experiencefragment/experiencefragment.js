@@ -2,7 +2,6 @@ import {
   checkAndHandleNestedBlocks,
   replaceBlockRowsPreservingNestedBlocks,
   getTextFromBlockRow,
-  getHtmlFromBlockRow,
   coerceAuthorClasses,
   escapeHtml,
   escapeHtmlAttribute,
@@ -40,8 +39,7 @@ function buildBlock(block, config) {
   config.mainEl = inner;
 }
 
-function appendEvents(config) {
-  if (!config?.mainEl) return;
+function appendEvents() {
 }
 
 export default async function decorate(block) {
