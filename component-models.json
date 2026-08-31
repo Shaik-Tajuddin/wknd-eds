@@ -180,6 +180,37 @@
     ]
   },
   {
+    "id": "experiencefragment",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-experiencefragment",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "aem-content",
+        "name": "fragmentVariationPath",
+        "label": "FragmentVariationPath"
+      }
+    ]
+  },
+  {
     "id": "fragment",
     "fields": [
       {
@@ -212,6 +243,78 @@
         "value": "",
         "label": "Text",
         "valueType": "string"
+      }
+    ]
+  },
+  {
+    "id": "text",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-text",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "richtext",
+        "name": "text",
+        "label": "Text"
+      },
+      {
+        "component": "richtext",
+        "name": "textIsRich",
+        "label": "TextIsRich"
+      }
+    ]
+  },
+  {
+    "id": "title",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-title",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "richtext",
+        "name": "jcr:title",
+        "label": "Jcr:title"
+      },
+      {
+        "component": "text",
+        "name": "type",
+        "label": "Type"
       }
     ]
   }
