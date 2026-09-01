@@ -237,7 +237,38 @@
       {
         "component": "aem-content",
         "name": "fragmentVariationPath",
-        "label": "FragmentVariationPath"
+        "label": "Fragment variation path"
+      },
+      {
+        "component": "reference",
+        "name": "image",
+        "label": "Portrait",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "nameText",
+        "label": "Name",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "occupation",
+        "label": "Occupation",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "socials",
+        "label": "Socials (Label|url per line)",
+        "valueType": "string",
+        "raw": true
+      },
+      {
+        "component": "richtext",
+        "name": "summary",
+        "label": "Summary",
+        "valueType": "string"
       }
     ]
   },

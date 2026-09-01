@@ -13,7 +13,10 @@
               "filter": "experiencefragment",
               "id": "",
               "classes": "eds-block-experiencefragment",
-              "fragmentVariationPath": "/content/experience-fragments/wknd/language-masters/en/contributors/kumar-selveraj/master"
+              "fragmentVariationPath": "/content/experience-fragments/wknd/language-masters/en/contributors/kumar-selveraj/master",
+              "nameText": "Kumar Selveraj",
+              "occupation": "Photographer | Surfer",
+              "socials": "Facebook|#selveraj\nInstagram|#selveraj\nTwitter|#selveraj"
             }
           }
         }
@@ -27,7 +30,12 @@
         { "component": "tab", "label": "General", "name": "tabGeneral" },
         { "component": "text", "name": "id", "label": "Block ID", "valueType": "string", "value": "" },
         { "component": "text", "name": "classes", "label": "Block classes", "valueType": "string", "value": "eds-block-experiencefragment", "hidden": true, "readOnly": true },
-        { "component": "aem-content", "name": "fragmentVariationPath", "label": "FragmentVariationPath" }
+        { "component": "aem-content", "name": "fragmentVariationPath", "label": "Fragment variation path" },
+        { "component": "reference", "name": "image", "label": "Portrait", "valueType": "string" },
+        { "component": "text", "name": "nameText", "label": "Name", "valueType": "string" },
+        { "component": "text", "name": "occupation", "label": "Occupation", "valueType": "string" },
+        { "component": "text", "name": "socials", "label": "Socials (Label|url per line)", "valueType": "string", "raw": true },
+        { "component": "richtext", "name": "summary", "label": "Summary", "valueType": "string" }
       ]
     }
   ],

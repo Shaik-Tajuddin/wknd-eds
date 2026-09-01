@@ -1,1 +1,219 @@
-{"status":"OK","message":"Processed by AI Provider conforming to CREATE_AEM_BLOCK.md","confidence":0.96}
+/* experiencefragment — WKND contributor card, scoped mobile-first */
+
+.experiencefragment {
+  --xf-accent: #ffea00;
+  --xf-ink: #202020;
+  --xf-muted: #696969;
+  --xf-surface: transparent;
+  --xf-social: #202020;
+  --xf-social-hover: #000;
+  --xf-radius-image: 50%;
+  --xf-image-size: 164px;
+  --xf-transition: 180ms ease;
+
+  display: block;
+  color: var(--xf-ink);
+  background: var(--xf-surface);
+  text-align: center;
+  padding: 0.5em 0.75rem 1em;
+}
+
+.experiencefragment-group {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem 1rem;
+  width: 100%;
+  margin: 0 auto 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.experiencefragment--contributor,
+.experiencefragment-group .experiencefragment {
+  max-width: 22rem;
+  margin-inline: auto;
+}
+
+.experiencefragment-inner--contributor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.experiencefragment-media {
+  position: relative;
+  width: var(--xf-image-size);
+  height: var(--xf-image-size);
+  border-radius: var(--xf-radius-image);
+  overflow: hidden;
+  background: #ebebeb;
+}
+
+.experiencefragment-media picture,
+.experiencefragment-media img,
+.experiencefragment-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--xf-radius-image);
+  display: block;
+}
+
+.experiencefragment-image {
+  opacity: 0;
+  transform: scale(1.04);
+  transition: opacity 320ms ease, transform 320ms ease;
+}
+
+.experiencefragment-image.is-loaded {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.experiencefragment-image.is-error {
+  opacity: 0.35;
+}
+
+.experiencefragment-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  width: 100%;
+}
+
+.experiencefragment-name {
+  margin: 0;
+  font-family: Asar, Georgia, 'Times New Roman', serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--xf-ink);
+}
+
+.experiencefragment-occupation {
+  margin: 0;
+  font-family: 'Source Sans Pro', 'Segoe UI', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  color: var(--xf-muted);
+}
+
+.experiencefragment-summary {
+  margin-top: 0.5rem;
+  max-width: 28ch;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--xf-muted);
+}
+
+.experiencefragment-summary p {
+  margin: 0;
+}
+
+.experiencefragment-socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem;
+  list-style: none;
+  margin: 0.85rem 0 0;
+  padding: 0;
+}
+
+.experiencefragment-social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 999px;
+  color: var(--xf-social);
+  text-decoration: none;
+  transition: transform var(--xf-transition), background-color var(--xf-transition), color var(--xf-transition);
+}
+
+.experiencefragment-social svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.experiencefragment-social:hover,
+.experiencefragment-social:focus-visible {
+  background: var(--xf-accent);
+  color: var(--xf-social-hover);
+  transform: translateY(-2px);
+  outline: none;
+}
+
+.experiencefragment-social.is-pressed {
+  transform: scale(0.94);
+}
+
+.experiencefragment-fallback-link {
+  margin-top: 0.75rem;
+  color: var(--xf-ink);
+  font-size: 0.875rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.experiencefragment--pending-enter {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+.experiencefragment.is-visible {
+  opacity: 1;
+  transform: none;
+  transition: opacity 420ms ease, transform 420ms ease;
+}
+
+.experiencefragment--contributor:hover .experiencefragment-media {
+  box-shadow: 0 0 0 3px var(--xf-accent);
+}
+
+@media (min-width: 600px) {
+  .experiencefragment-group {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1.25rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .experiencefragment-group {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    max-width: 1200px;
+  }
+
+  .experiencefragment {
+    padding-top: 0.5em;
+    padding-bottom: 1em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .experiencefragment,
+  .experiencefragment-image,
+  .experiencefragment-social,
+  .experiencefragment.is-visible {
+    transition: none !important;
+    transform: none !important;
+  }
+
+  .experiencefragment-image {
+    opacity: 1;
+  }
+}
+
+@media print {
+  .experiencefragment {
+    break-inside: avoid;
+  }
+
+  .experiencefragment-socials {
+    display: none;
+  }
+}
