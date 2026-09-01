@@ -1,0 +1,43 @@
+{
+  "definitions": [
+    {
+      "title": "Sharing",
+      "id": "sharing",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": {
+              "name": "Sharing",
+              "model": "sharing",
+              "filter": "sharing",
+              "id": "sharing-section-1",
+              "classes": "eds-block-sharing",
+              "text": "Default Content"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "sharing",
+      "fields": [
+        { "component": "tab", "label": "General", "name": "tabGeneral" },
+        { "component": "text", "name": "id", "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)", "valueType": "string", "value": "sharing-section-1" },
+        { "component": "multiselect", "name": "classes", "label": "CSS Classes (style variants)", "valueType": "string[]", "options": [
+          { "name": "Dark tone", "value": "dark-tone" },
+          { "name": "Compact spacing", "value": "compact" },
+          { "name": "Emphasis tone", "value": "tone-emphasis" },
+          { "name": "Align center", "value": "align-center" },
+          { "name": "Align right", "value": "align-right" }
+        ], "value": ["eds-block-sharing"] },
+        { "component": "richtext", "name": "text", "label": "Text" }
+      ]
+    }
+  ],
+  "filters": [
+    { "id": "sharing", "components": [] }
+  ]
+}

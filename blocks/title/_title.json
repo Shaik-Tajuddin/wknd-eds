@@ -1,0 +1,45 @@
+{
+  "definitions": [
+    {
+      "title": "Title",
+      "id": "title",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": {
+              "name": "Title",
+              "model": "title",
+              "filter": "title",
+              "id": "title-section-1",
+              "classes": "eds-block-title",
+              "jcr:title": "Share this Adventure",
+              "type": "h5"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "title",
+      "fields": [
+        { "component": "tab", "label": "General", "name": "tabGeneral" },
+        { "component": "text", "name": "id", "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)", "valueType": "string", "value": "title-section-1" },
+        { "component": "multiselect", "name": "classes", "label": "CSS Classes (style variants)", "valueType": "string[]", "options": [
+          { "name": "Dark tone", "value": "dark-tone" },
+          { "name": "Compact spacing", "value": "compact" },
+          { "name": "Emphasis tone", "value": "tone-emphasis" },
+          { "name": "Align center", "value": "align-center" },
+          { "name": "Align right", "value": "align-right" }
+        ], "value": ["eds-block-title"] },
+        { "component": "richtext", "name": "jcr:title", "label": "Jcr:title" },
+        { "component": "text", "name": "type", "label": "Type" }
+      ]
+    }
+  ],
+  "filters": [
+    { "id": "title", "components": [] }
+  ]
+}

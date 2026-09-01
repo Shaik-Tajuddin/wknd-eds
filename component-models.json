@@ -142,6 +142,74 @@
     ]
   },
   {
+    "id": "breadcrumb",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)",
+        "valueType": "string",
+        "value": "breadcrumb-section-1"
+      },
+      {
+        "component": "multiselect",
+        "name": "classes",
+        "label": "CSS Classes (style variants)",
+        "valueType": "string[]",
+        "options": [
+          {
+            "name": "Dark tone",
+            "value": "dark-tone"
+          },
+          {
+            "name": "Compact spacing",
+            "value": "compact"
+          },
+          {
+            "name": "Emphasis tone",
+            "value": "tone-emphasis"
+          },
+          {
+            "name": "Align center",
+            "value": "align-center"
+          },
+          {
+            "name": "Align right",
+            "value": "align-right"
+          }
+        ],
+        "value": [
+          "eds-block-breadcrumb"
+        ]
+      },
+      {
+        "component": "text",
+        "name": "startLevel",
+        "label": "StartLevel"
+      },
+      {
+        "component": "text",
+        "name": "disableShadowing",
+        "label": "DisableShadowing"
+      },
+      {
+        "component": "text",
+        "name": "showHidden",
+        "label": "ShowHidden"
+      },
+      {
+        "component": "text",
+        "name": "hideCurrent",
+        "label": "HideCurrent"
+      }
+    ]
+  },
+  {
     "id": "card",
     "fields": [
       {
@@ -161,6 +229,64 @@
     ]
   },
   {
+    "id": "carousel",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)",
+        "valueType": "string",
+        "value": "carousel-section-1"
+      },
+      {
+        "component": "multiselect",
+        "name": "classes",
+        "label": "CSS Classes (style variants)",
+        "valueType": "string[]",
+        "options": [
+          {
+            "name": "Dark tone",
+            "value": "dark-tone"
+          },
+          {
+            "name": "Compact spacing",
+            "value": "compact"
+          },
+          {
+            "name": "Emphasis tone",
+            "value": "tone-emphasis"
+          },
+          {
+            "name": "Align center",
+            "value": "align-center"
+          },
+          {
+            "name": "Align right",
+            "value": "align-right"
+          }
+        ],
+        "value": [
+          "eds-block-carousel"
+        ]
+      },
+      {
+        "component": "text",
+        "name": "autopauseDisabled",
+        "label": "AutopauseDisabled"
+      },
+      {
+        "component": "text",
+        "name": "autoplay",
+        "label": "Autoplay"
+      }
+    ]
+  },
+  {
     "id": "columns",
     "fields": [
       {
@@ -176,6 +302,84 @@
         "name": "rows",
         "value": "",
         "label": "Rows"
+      }
+    ]
+  },
+  {
+    "id": "contentfragment",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)",
+        "valueType": "string",
+        "value": "contentfragment-section-1"
+      },
+      {
+        "component": "multiselect",
+        "name": "classes",
+        "label": "CSS Classes (style variants)",
+        "valueType": "string[]",
+        "options": [
+          {
+            "name": "Dark tone",
+            "value": "dark-tone"
+          },
+          {
+            "name": "Compact spacing",
+            "value": "compact"
+          },
+          {
+            "name": "Emphasis tone",
+            "value": "tone-emphasis"
+          },
+          {
+            "name": "Align center",
+            "value": "align-center"
+          },
+          {
+            "name": "Align right",
+            "value": "align-right"
+          }
+        ],
+        "value": [
+          "eds-block-contentfragment"
+        ]
+      },
+      {
+        "component": "richtext",
+        "name": "text",
+        "label": "Text"
+      },
+      {
+        "component": "text",
+        "name": "variationName",
+        "label": "VariationName"
+      },
+      {
+        "component": "text",
+        "name": "displayMode",
+        "label": "DisplayMode"
+      },
+      {
+        "component": "aem-content",
+        "name": "fragmentPath",
+        "label": "FragmentPath"
+      },
+      {
+        "component": "text",
+        "name": "paragraphScope",
+        "label": "ParagraphScope"
+      },
+      {
+        "component": "text",
+        "name": "elementNames",
+        "label": "ElementNames"
       }
     ]
   },
@@ -212,6 +416,248 @@
         "value": "",
         "label": "Text",
         "valueType": "string"
+      }
+    ]
+  },
+  {
+    "id": "image",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)",
+        "valueType": "string",
+        "value": "image-section-1"
+      },
+      {
+        "component": "multiselect",
+        "name": "classes",
+        "label": "CSS Classes (style variants)",
+        "valueType": "string[]",
+        "options": [
+          {
+            "name": "Dark tone",
+            "value": "dark-tone"
+          },
+          {
+            "name": "Compact spacing",
+            "value": "compact"
+          },
+          {
+            "name": "Emphasis tone",
+            "value": "tone-emphasis"
+          },
+          {
+            "name": "Align center",
+            "value": "align-center"
+          },
+          {
+            "name": "Align right",
+            "value": "align-right"
+          }
+        ],
+        "value": [
+          "eds-block-image"
+        ]
+      },
+      {
+        "component": "text",
+        "name": "fileReference",
+        "label": "FileReference"
+      },
+      {
+        "component": "richtext",
+        "name": "displayPopupTitle",
+        "label": "DisplayPopupTitle"
+      },
+      {
+        "component": "richtext",
+        "name": "titleValueFromDAM",
+        "label": "TitleValueFromDAM"
+      },
+      {
+        "component": "text",
+        "name": "isDecorative",
+        "label": "IsDecorative"
+      },
+      {
+        "component": "text",
+        "name": "altValueFromDAM",
+        "label": "AltValueFromDAM"
+      },
+      {
+        "component": "text",
+        "name": "imageCrop",
+        "label": "ImageCrop"
+      }
+    ]
+  },
+  {
+    "id": "sharing",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)",
+        "valueType": "string",
+        "value": "sharing-section-1"
+      },
+      {
+        "component": "multiselect",
+        "name": "classes",
+        "label": "CSS Classes (style variants)",
+        "valueType": "string[]",
+        "options": [
+          {
+            "name": "Dark tone",
+            "value": "dark-tone"
+          },
+          {
+            "name": "Compact spacing",
+            "value": "compact"
+          },
+          {
+            "name": "Emphasis tone",
+            "value": "tone-emphasis"
+          },
+          {
+            "name": "Align center",
+            "value": "align-center"
+          },
+          {
+            "name": "Align right",
+            "value": "align-right"
+          }
+        ],
+        "value": [
+          "eds-block-sharing"
+        ]
+      },
+      {
+        "component": "richtext",
+        "name": "text",
+        "label": "Text"
+      }
+    ]
+  },
+  {
+    "id": "tabs",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)",
+        "valueType": "string",
+        "value": "tabs-section-1"
+      },
+      {
+        "component": "multiselect",
+        "name": "classes",
+        "label": "CSS Classes (style variants)",
+        "valueType": "string[]",
+        "options": [
+          {
+            "name": "Dark tone",
+            "value": "dark-tone"
+          },
+          {
+            "name": "Compact spacing",
+            "value": "compact"
+          },
+          {
+            "name": "Emphasis tone",
+            "value": "tone-emphasis"
+          },
+          {
+            "name": "Align center",
+            "value": "align-center"
+          },
+          {
+            "name": "Align right",
+            "value": "align-right"
+          }
+        ],
+        "value": [
+          "eds-block-tabs"
+        ]
+      },
+      {
+        "component": "text",
+        "name": "accessibilityLabel",
+        "label": "AccessibilityLabel"
+      }
+    ]
+  },
+  {
+    "id": "title",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)",
+        "valueType": "string",
+        "value": "title-section-1"
+      },
+      {
+        "component": "multiselect",
+        "name": "classes",
+        "label": "CSS Classes (style variants)",
+        "valueType": "string[]",
+        "options": [
+          {
+            "name": "Dark tone",
+            "value": "dark-tone"
+          },
+          {
+            "name": "Compact spacing",
+            "value": "compact"
+          },
+          {
+            "name": "Emphasis tone",
+            "value": "tone-emphasis"
+          },
+          {
+            "name": "Align center",
+            "value": "align-center"
+          },
+          {
+            "name": "Align right",
+            "value": "align-right"
+          }
+        ],
+        "value": [
+          "eds-block-title"
+        ]
+      },
+      {
+        "component": "richtext",
+        "name": "jcr:title",
+        "label": "Jcr:title"
+      },
+      {
+        "component": "text",
+        "name": "type",
+        "label": "Type"
       }
     ]
   }

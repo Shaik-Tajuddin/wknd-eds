@@ -19,10 +19,18 @@
     ]
   },
   {
+    "id": "breadcrumb",
+    "components": []
+  },
+  {
     "id": "cards",
     "components": [
       "card"
     ]
+  },
+  {
+    "id": "carousel",
+    "components": []
   },
   {
     "id": "columns",
@@ -38,5 +46,25 @@
       "button",
       "title"
     ]
+  },
+  {
+    "id": "contentfragment",
+    "components": []
+  },
+  {
+    "id": "image",
+    "components": []
+  },
+  {
+    "id": "sharing",
+    "components": []
+  },
+  {
+    "id": "tabs",
+    "components": []
+  },
+  {
+    "id": "title",
+    "components": []
   }
 ]

@@ -83,6 +83,28 @@
       "id": "blocks",
       "components": [
         {
+          "title": "Breadcrumb",
+          "id": "breadcrumb",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Breadcrumb",
+                  "model": "breadcrumb",
+                  "filter": "breadcrumb",
+                  "id": "breadcrumb-section-1",
+                  "classes": "eds-block-breadcrumb",
+                  "startLevel": "4",
+                  "disableShadowing": "false",
+                  "showHidden": "false",
+                  "hideCurrent": "false"
+                }
+              }
+            }
+          }
+        },
+        {
           "title": "Cards",
           "id": "cards",
           "plugins": {
@@ -113,6 +135,26 @@
           }
         },
         {
+          "title": "Carousel",
+          "id": "carousel",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Carousel",
+                  "model": "carousel",
+                  "filter": "carousel",
+                  "id": "carousel-section-1",
+                  "classes": "eds-block-carousel",
+                  "autopauseDisabled": "false",
+                  "autoplay": "false"
+                }
+              }
+            }
+          }
+        },
+        {
           "title": "Columns",
           "id": "columns",
           "plugins": {
@@ -122,6 +164,30 @@
                 "template": {
                   "columns": "2",
                   "rows": "1"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Contentfragment",
+          "id": "contentfragment",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Contentfragment",
+                  "model": "contentfragment",
+                  "filter": "contentfragment",
+                  "id": "contentfragment-section-1",
+                  "classes": "eds-block-contentfragment",
+                  "text": "Ski Touring Mont Blanc When choosing clothing for ski touring you want to think light, warm, and versatile. Weather can change from warm and sunny in the afternoon to frigid bone-chilling temperatures in the evening. Be prepared to switch from carrying most of your clothes and gear in your rucksack to avoid the heat to wearing nearly everything you have to keep warm! Preparing for the unpredictable conditions is definitely part of the adventure! Headwear: warm hat, sun-cap, or wide-brim hat for sun protection, ski helmet, snow cap/beanie. An outer shell jacket made of waterproof and breathable material like Gore-Tex. One with a hood is preferable to avoid letting snow inside. Multiple layers of thin fleece - rather than a single thick layer. Multiple layers allow for easy adding or removing of layers depending on the temperature and activity. Insulation layer like a down or Primaloft jacket is a good item to have ready to wear in the event of cold weather, it can live in your rucksack as a spare layer and can come in very handy for sudden changes in the weather. A pair of thermal base layer pants under a shell. As with all ski touring trips, you’ll want to go with all-mountain/freeride skis, ski touring boots and ski touring bindings. Dedicated ski touring boots or hybrid freeride boots are required for all touring trips to make it easier and more comfortable to walk uphill.",
+                  "variationName": "master",
+                  "displayMode": "singleText",
+                  "fragmentPath": "/content/dam/wknd-shared/en/adventures/ski-touring-mont-blanc/ski-touring-mont-blanc",
+                  "paragraphScope": "range",
+                  "elementNames": "gearList"
                 }
               }
             }
@@ -152,6 +218,88 @@
                 "template": {
                   "name": "Hero",
                   "model": "hero"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Image",
+          "id": "image",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Image",
+                  "model": "image",
+                  "filter": "image",
+                  "id": "image-section-1",
+                  "classes": "eds-block-image",
+                  "fileReference": "/content/dam/wknd-shared/en/activities/hiking/alpinists-himalayas.jpg",
+                  "displayPopupTitle": "true",
+                  "titleValueFromDAM": "true",
+                  "isDecorative": "false",
+                  "altValueFromDAM": "true",
+                  "imageCrop": "0,199,1127,738"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Sharing",
+          "id": "sharing",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Sharing",
+                  "model": "sharing",
+                  "filter": "sharing",
+                  "id": "sharing-section-1",
+                  "classes": "eds-block-sharing",
+                  "text": "Default Content"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Tabs",
+          "id": "tabs",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Tabs",
+                  "model": "tabs",
+                  "filter": "tabs",
+                  "id": "tabs-section-1",
+                  "classes": "eds-block-tabs",
+                  "accessibilityLabel": "adventure trip details"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Title",
+          "id": "title",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Title",
+                  "model": "title",
+                  "filter": "title",
+                  "id": "title-section-1",
+                  "classes": "eds-block-title",
+                  "jcr:title": "Share this Adventure",
+                  "type": "h5"
                 }
               }
             }
