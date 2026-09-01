@@ -157,12 +157,9 @@
                   "name": "Experiencefragment",
                   "model": "experiencefragment",
                   "filter": "experiencefragment",
-                  "id": "",
+                  "id": "experiencefragment-section-1",
                   "classes": "eds-block-experiencefragment",
-                  "fragmentVariationPath": "/content/experience-fragments/wknd/language-masters/en/contributors/kumar-selveraj/master",
-                  "nameText": "Kumar Selveraj",
-                  "occupation": "Photographer | Surfer",
-                  "socials": "Facebook|#selveraj\nInstagram|#selveraj\nTwitter|#selveraj"
+                  "fragmentVariationPath": "/content/experience-fragments/wknd/language-masters/en/contributors/kumar-selveraj/master"
                 }
               }
             }
@@ -229,7 +226,7 @@
                   "name": "Text",
                   "model": "text",
                   "filter": "text",
-                  "id": "",
+                  "id": "text-section-1",
                   "classes": "eds-block-text",
                   "text": "<p><i>Meet our extraordinary travel guides. When you travel with a certified WKND guide you gain access to attractions and perspectives not found on the pages of a guide book.</i></p>\n",
                   "textIsRich": "true"
@@ -249,7 +246,7 @@
                   "name": "Title",
                   "model": "title",
                   "filter": "title",
-                  "id": "",
+                  "id": "title-section-1",
                   "classes": "eds-block-title",
                   "jcr:title": "WKND Guides",
                   "type": "h2"

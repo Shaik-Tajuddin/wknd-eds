@@ -221,54 +221,45 @@
       {
         "component": "text",
         "name": "id",
-        "label": "Block ID",
+        "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)",
         "valueType": "string",
-        "value": ""
+        "value": "experiencefragment-section-1"
       },
       {
-        "component": "text",
+        "component": "multiselect",
         "name": "classes",
-        "label": "Block classes",
-        "valueType": "string",
-        "value": "eds-block-experiencefragment",
-        "hidden": true,
-        "readOnly": true
+        "label": "CSS Classes (style variants)",
+        "valueType": "string[]",
+        "options": [
+          {
+            "name": "Dark tone",
+            "value": "dark-tone"
+          },
+          {
+            "name": "Compact spacing",
+            "value": "compact"
+          },
+          {
+            "name": "Emphasis tone",
+            "value": "tone-emphasis"
+          },
+          {
+            "name": "Align center",
+            "value": "align-center"
+          },
+          {
+            "name": "Align right",
+            "value": "align-right"
+          }
+        ],
+        "value": [
+          "eds-block-experiencefragment"
+        ]
       },
       {
         "component": "aem-content",
         "name": "fragmentVariationPath",
-        "label": "Fragment variation path"
-      },
-      {
-        "component": "reference",
-        "name": "image",
-        "label": "Portrait",
-        "valueType": "string"
-      },
-      {
-        "component": "text",
-        "name": "nameText",
-        "label": "Name",
-        "valueType": "string"
-      },
-      {
-        "component": "text",
-        "name": "occupation",
-        "label": "Occupation",
-        "valueType": "string"
-      },
-      {
-        "component": "text",
-        "name": "socials",
-        "label": "Socials (Label|url per line)",
-        "valueType": "string",
-        "raw": true
-      },
-      {
-        "component": "richtext",
-        "name": "summary",
-        "label": "Summary",
-        "valueType": "string"
+        "label": "FragmentVariationPath"
       }
     ]
   },
@@ -355,18 +346,40 @@
       {
         "component": "text",
         "name": "id",
-        "label": "Block ID",
+        "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)",
         "valueType": "string",
-        "value": ""
+        "value": "text-section-1"
       },
       {
-        "component": "text",
+        "component": "multiselect",
         "name": "classes",
-        "label": "Block classes",
-        "valueType": "string",
-        "value": "eds-block-text",
-        "hidden": true,
-        "readOnly": true
+        "label": "CSS Classes (style variants)",
+        "valueType": "string[]",
+        "options": [
+          {
+            "name": "Dark tone",
+            "value": "dark-tone"
+          },
+          {
+            "name": "Compact spacing",
+            "value": "compact"
+          },
+          {
+            "name": "Emphasis tone",
+            "value": "tone-emphasis"
+          },
+          {
+            "name": "Align center",
+            "value": "align-center"
+          },
+          {
+            "name": "Align right",
+            "value": "align-right"
+          }
+        ],
+        "value": [
+          "eds-block-text"
+        ]
       },
       {
         "component": "richtext",
@@ -391,18 +404,40 @@
       {
         "component": "text",
         "name": "id",
-        "label": "Block ID",
+        "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)",
         "valueType": "string",
-        "value": ""
+        "value": "title-section-1"
       },
       {
-        "component": "text",
+        "component": "multiselect",
         "name": "classes",
-        "label": "Block classes",
-        "valueType": "string",
-        "value": "eds-block-title",
-        "hidden": true,
-        "readOnly": true
+        "label": "CSS Classes (style variants)",
+        "valueType": "string[]",
+        "options": [
+          {
+            "name": "Dark tone",
+            "value": "dark-tone"
+          },
+          {
+            "name": "Compact spacing",
+            "value": "compact"
+          },
+          {
+            "name": "Emphasis tone",
+            "value": "tone-emphasis"
+          },
+          {
+            "name": "Align center",
+            "value": "align-center"
+          },
+          {
+            "name": "Align right",
+            "value": "align-right"
+          }
+        ],
+        "value": [
+          "eds-block-title"
+        ]
       },
       {
         "component": "richtext",
