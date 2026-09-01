@@ -15,7 +15,8 @@
       "hero",
       "cards",
       "columns",
-      "fragment"
+      "fragment",
+      "experiencefragment"
     ]
   },
   {
@@ -38,5 +39,17 @@
       "button",
       "title"
     ]
+  },
+  {
+    "id": "experiencefragment",
+    "components": []
+  },
+  {
+    "id": "text",
+    "components": []
+  },
+  {
+    "id": "title",
+    "components": []
   }
 ]
