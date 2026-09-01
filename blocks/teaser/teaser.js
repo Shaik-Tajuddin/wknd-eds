@@ -12,14 +12,14 @@ import {
 /**
  * Row layout parsed from JCR component schema:
  * 0: id
- * 1: jcr:title
+ * 1: jcrTitle
  * 2: fileReference
  * 3: actionsEnabled
  * 4: pretitle
  * 5: titleFromPage
  * 6: descriptionFromPage
  * 7: textIsRich
- * 8: jcr:description
+ * 8: jcrDescription
  */
 function extractConfig(block) {
   if (!block) return {};

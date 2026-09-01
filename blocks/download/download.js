@@ -12,10 +12,10 @@ import {
 /**
  * Row layout parsed from JCR component schema:
  * 0: id
- * 1: jcr:title
+ * 1: jcrTitle
  * 2: fileReference
  * 3: inline
- * 4: jcr:description
+ * 4: jcrDescription
  * 5: titleFromAsset
  * 6: textIsRich
  * 7: actionText

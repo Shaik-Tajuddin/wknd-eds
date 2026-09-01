@@ -13,7 +13,7 @@ import {
  * Row layout parsed from JCR component schema:
  * 0: id
  * 1: type
- * 2: jcr:title
+ * 2: jcrTitle
  */
 function extractConfig(block) {
   if (!block) return {};
