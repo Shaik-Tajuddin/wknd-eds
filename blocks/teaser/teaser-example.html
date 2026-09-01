@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Teaser — Universal Editor Demo</title>
+    <style>
+      .teaser {
+        margin: 28px auto;
+        max-width: 1200px;
+        padding: 0 16px;
+      }
+      
+      .teaser .teaser-inner {
+        background: #fff;
+        border-radius: 10px;
+        padding: 24px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 5%);
+      }
+      
+      .teaser .teaser-title h2 {
+        margin: 0 0 10px;
+        font-size: 1.6rem;
+        color: #0f172a;
+      }
+      
+      .teaser .teaser-text p {
+        color: #475569;
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+      
+      .teaser .teaser-cta {
+        margin-top: 16px;
+      }
+      
+      .teaser .teaser-cta a.brand-cta {
+        display: inline-block;
+        background: #f97316;
+        color: #fff;
+        font-weight: 700;
+        padding: 10px 18px;
+        border-radius: 6px;
+        text-decoration: none;
+      }
+      
+      .teaser.teaser-align-center {
+        text-align: center;
+      }
+      
+      .teaser.teaser-tone-emphasis .teaser-inner {
+        background: #0f172a;
+        color: #fff;
+        border-color: #334155;
+      }
+      
+      .teaser.teaser-tone-emphasis .teaser-title h2 {
+        color: #fff;
+      }
+      
+      .teaser.teaser-tone-emphasis .teaser-text p {
+        color: #cbd5e1;
+      }
+      
+    </style>
+  </head>
+  <body style="font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; padding:24px; background:#f8fafc;">
+    <main style="max-width:960px; margin:0 auto;">
+      <div class="block-example-variant-section" style="margin-bottom:32px; background:#fff; padding:24px; border-radius:8px; border:1px solid #e2e8f0; box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+        <h2 style="font-size:1.2rem; font-weight:700; margin-top:0; margin-bottom:4px; color:#0f172a;">Teaser Block</h2>
+        <p style="color:#64748b; font-size:0.85rem; margin-top:0; margin-bottom:20px;">JCR Path: <code>/content/wknd/language-masters/en/magazine</code></p>
+        <div class="teaser eds-block-teaser">
+          <div><div>demo-id</div></div>
+          <div><div><p>Fly Fishing the Amazon</p></div></div>
+          <div><div><p>/content/dam/wknd-shared/en/magazine/fly-fishing-amazon/amazon-river-02.jpg</p></div></div>
+          <div><div><p>true</p></div></div>
+          <div><div><p>Featured Article</p></div></div>
+          <div><div><p>false</p></div></div>
+          <div><div><p>false</p></div></div>
+          <div><div><p>true</p></div></div>
+          <div><div><p>Experience the Amazon like never before</p></div></div>
+        </div>
+      </div>
+    </main>
+    <script>
+      (function() {
+        function getText(row) {
+          if (!row) return '';
+          const col = row.querySelector('div');
+          return col ? col.textContent.trim() : '';
+        }
+        function getHtml(row) {
+          if (!row) return '';
+          const col = row.querySelector('div');
+          return col ? col.innerHTML : '';
+        }
+        const block = document.querySelector('.teaser');
+        if (block) {
+          const rows = [...block.children];
+          const config = {
+            id: getText(rows[0]),
+            jcr:title: getHtml(rows[1]),
+            fileReference: getHtml(rows[2]),
+            actionsEnabled: getHtml(rows[3]),
+            pretitle: getHtml(rows[4]),
+            titleFromPage: getHtml(rows[5]),
+            descriptionFromPage: getHtml(rows[6]),
+            textIsRich: getHtml(rows[7]),
+            jcr:description: getHtml(rows[8]),
+          };
+          const inner = document.createElement('div');
+          inner.className = 'teaser-inner';
+          if (config.jcr:title) {
+            const d = document.createElement('div');
+            d.className = 'teaser-jcr:title';
+            d.innerHTML = config.jcr:title;
+            inner.appendChild(d);
+          }
+          if (config.fileReference) {
+            const img = document.createElement('img');
+            img.src = config.fileReference;
+            img.alt = 'Teaser';
+            img.className = 'teaser-image';
+            img.style.maxWidth = '100%';
+            img.style.height = 'auto';
+            inner.appendChild(img);
+          }
+          if (config.actionsEnabled) {
+            const d = document.createElement('div');
+            d.className = 'teaser-actionsenabled';
+            d.innerHTML = config.actionsEnabled;
+            inner.appendChild(d);
+          }
+          if (config.pretitle) {
+            const d = document.createElement('div');
+            d.className = 'teaser-pretitle';
+            d.innerHTML = config.pretitle;
+            inner.appendChild(d);
+          }
+          if (config.titleFromPage) {
+            const d = document.createElement('div');
+            d.className = 'teaser-titlefrompage';
+            d.innerHTML = config.titleFromPage;
+            inner.appendChild(d);
+          }
+          if (config.descriptionFromPage) {
+            const d = document.createElement('div');
+            d.className = 'teaser-descriptionfrompage';
+            d.innerHTML = config.descriptionFromPage;
+            inner.appendChild(d);
+          }
+          if (config.textIsRich) {
+            const d = document.createElement('div');
+            d.className = 'teaser-textisrich';
+            d.innerHTML = config.textIsRich;
+            inner.appendChild(d);
+          }
+          if (config.jcr:description) {
+            const d = document.createElement('div');
+            d.className = 'teaser-jcr:description';
+            d.innerHTML = config.jcr:description;
+            inner.appendChild(d);
+          }
+          block.innerHTML = '';
+          block.appendChild(inner);
+          if (config.id) block.id = config.id;
+        }
+      })();
+    </script>
+  </body>
+</html>
