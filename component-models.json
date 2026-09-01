@@ -142,6 +142,119 @@
     ]
   },
   {
+    "id": "accordion",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-accordion",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "text",
+        "name": "headingElement",
+        "label": "HeadingElement"
+      },
+      {
+        "component": "text",
+        "name": "singleExpansion",
+        "label": "SingleExpansion"
+      }
+    ]
+  },
+  {
+    "id": "breadcrumb",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-breadcrumb",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "text",
+        "name": "startLevel",
+        "label": "StartLevel"
+      },
+      {
+        "component": "text",
+        "name": "disableShadowing",
+        "label": "DisableShadowing"
+      },
+      {
+        "component": "text",
+        "name": "showHidden",
+        "label": "ShowHidden"
+      },
+      {
+        "component": "text",
+        "name": "hideCurrent",
+        "label": "HideCurrent"
+      }
+    ]
+  },
+  {
+    "id": "button",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-button",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "richtext",
+        "name": "text",
+        "label": "Text"
+      }
+    ]
+  },
+  {
     "id": "card",
     "fields": [
       {
@@ -161,6 +274,42 @@
     ]
   },
   {
+    "id": "carousel",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-carousel",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "text",
+        "name": "autopauseDisabled",
+        "label": "AutopauseDisabled"
+      },
+      {
+        "component": "text",
+        "name": "autoplay",
+        "label": "Autoplay"
+      }
+    ]
+  },
+  {
     "id": "columns",
     "fields": [
       {
@@ -176,6 +325,159 @@
         "name": "rows",
         "value": "",
         "label": "Rows"
+      }
+    ]
+  },
+  {
+    "id": "contentfragment",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-contentfragment",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "richtext",
+        "name": "text",
+        "label": "Text"
+      },
+      {
+        "component": "text",
+        "name": "variationName",
+        "label": "VariationName"
+      },
+      {
+        "component": "text",
+        "name": "displayMode",
+        "label": "DisplayMode"
+      },
+      {
+        "component": "aem-content",
+        "name": "fragmentPath",
+        "label": "FragmentPath"
+      },
+      {
+        "component": "text",
+        "name": "elementNames",
+        "label": "ElementNames"
+      },
+      {
+        "component": "text",
+        "name": "paragraphScope",
+        "label": "ParagraphScope"
+      }
+    ]
+  },
+  {
+    "id": "download",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-download",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "richtext",
+        "name": "jcr:title",
+        "label": "Jcr:title"
+      },
+      {
+        "component": "text",
+        "name": "fileReference",
+        "label": "FileReference"
+      },
+      {
+        "component": "text",
+        "name": "inline",
+        "label": "Inline"
+      },
+      {
+        "component": "richtext",
+        "name": "jcr:description",
+        "label": "Jcr:description"
+      },
+      {
+        "component": "richtext",
+        "name": "titleFromAsset",
+        "label": "TitleFromAsset"
+      },
+      {
+        "component": "richtext",
+        "name": "textIsRich",
+        "label": "TextIsRich"
+      },
+      {
+        "component": "richtext",
+        "name": "actionText",
+        "label": "ActionText"
+      },
+      {
+        "component": "richtext",
+        "name": "descriptionFromAsset",
+        "label": "DescriptionFromAsset"
+      }
+    ]
+  },
+  {
+    "id": "experiencefragment",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-experiencefragment",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "aem-content",
+        "name": "fragmentVariationPath",
+        "label": "FragmentVariationPath"
       }
     ]
   },
@@ -212,6 +514,395 @@
         "value": "",
         "label": "Text",
         "valueType": "string"
+      }
+    ]
+  },
+  {
+    "id": "image-list",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-image-list",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "text",
+        "name": "tagsMatch",
+        "label": "TagsMatch"
+      },
+      {
+        "component": "text",
+        "name": "orderBy",
+        "label": "OrderBy"
+      },
+      {
+        "component": "text",
+        "name": "sortOrder",
+        "label": "SortOrder"
+      },
+      {
+        "component": "text",
+        "name": "childDepth",
+        "label": "ChildDepth"
+      },
+      {
+        "component": "text",
+        "name": "listFrom",
+        "label": "ListFrom"
+      }
+    ]
+  },
+  {
+    "id": "image",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-image",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "text",
+        "name": "fileReference",
+        "label": "FileReference"
+      }
+    ]
+  },
+  {
+    "id": "list",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-list",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "text",
+        "name": "showModificationDate",
+        "label": "ShowModificationDate"
+      },
+      {
+        "component": "text",
+        "name": "tagsMatch",
+        "label": "TagsMatch"
+      },
+      {
+        "component": "aem-content",
+        "name": "linkItems",
+        "label": "LinkItems"
+      },
+      {
+        "component": "text",
+        "name": "orderBy",
+        "label": "OrderBy"
+      },
+      {
+        "component": "text",
+        "name": "parentPage",
+        "label": "ParentPage"
+      },
+      {
+        "component": "text",
+        "name": "sortOrder",
+        "label": "SortOrder"
+      },
+      {
+        "component": "text",
+        "name": "maxItems",
+        "label": "MaxItems"
+      },
+      {
+        "component": "richtext",
+        "name": "showDescription",
+        "label": "ShowDescription"
+      },
+      {
+        "component": "text",
+        "name": "childDepth",
+        "label": "ChildDepth"
+      },
+      {
+        "component": "text",
+        "name": "listFrom",
+        "label": "ListFrom"
+      }
+    ]
+  },
+  {
+    "id": "separator",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-separator",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "richtext",
+        "name": "text",
+        "label": "Text"
+      }
+    ]
+  },
+  {
+    "id": "sharing",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-sharing",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "richtext",
+        "name": "text",
+        "label": "Text"
+      }
+    ]
+  },
+  {
+    "id": "tabs",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-tabs",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "text",
+        "name": "accessibilityLabel",
+        "label": "AccessibilityLabel"
+      }
+    ]
+  },
+  {
+    "id": "teaser",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-teaser",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "richtext",
+        "name": "jcr:title",
+        "label": "Jcr:title"
+      },
+      {
+        "component": "text",
+        "name": "fileReference",
+        "label": "FileReference"
+      },
+      {
+        "component": "text",
+        "name": "actionsEnabled",
+        "label": "ActionsEnabled"
+      },
+      {
+        "component": "richtext",
+        "name": "pretitle",
+        "label": "Pretitle"
+      },
+      {
+        "component": "richtext",
+        "name": "titleFromPage",
+        "label": "TitleFromPage"
+      },
+      {
+        "component": "richtext",
+        "name": "descriptionFromPage",
+        "label": "DescriptionFromPage"
+      },
+      {
+        "component": "richtext",
+        "name": "textIsRich",
+        "label": "TextIsRich"
+      },
+      {
+        "component": "richtext",
+        "name": "jcr:description",
+        "label": "Jcr:description"
+      }
+    ]
+  },
+  {
+    "id": "text",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-text",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "richtext",
+        "name": "text",
+        "label": "Text"
+      },
+      {
+        "component": "richtext",
+        "name": "textIsRich",
+        "label": "TextIsRich"
+      }
+    ]
+  },
+  {
+    "id": "title",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "name": "classes",
+        "label": "Block classes",
+        "valueType": "string",
+        "value": "eds-block-title",
+        "hidden": true,
+        "readOnly": true
+      },
+      {
+        "component": "text",
+        "name": "type",
+        "label": "Type"
+      },
+      {
+        "component": "richtext",
+        "name": "jcr:title",
+        "label": "Jcr:title"
       }
     ]
   }

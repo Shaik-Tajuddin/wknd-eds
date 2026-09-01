@@ -83,6 +83,67 @@
       "id": "blocks",
       "components": [
         {
+          "title": "Accordion",
+          "id": "accordion",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Accordion",
+                  "model": "accordion",
+                  "filter": "accordion",
+                  "id": "",
+                  "classes": "eds-block-accordion",
+                  "headingElement": "h3",
+                  "singleExpansion": "false"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Breadcrumb",
+          "id": "breadcrumb",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Breadcrumb",
+                  "model": "breadcrumb",
+                  "filter": "breadcrumb",
+                  "id": "",
+                  "classes": "eds-block-breadcrumb",
+                  "startLevel": "4",
+                  "disableShadowing": "false",
+                  "showHidden": "false",
+                  "hideCurrent": "false"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Button",
+          "id": "button",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Button",
+                  "model": "button",
+                  "filter": "button",
+                  "id": "",
+                  "classes": "eds-block-button",
+                  "text": "Default Content"
+                }
+              }
+            }
+          }
+        },
+        {
           "title": "Cards",
           "id": "cards",
           "plugins": {
@@ -113,6 +174,26 @@
           }
         },
         {
+          "title": "Carousel",
+          "id": "carousel",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Carousel",
+                  "model": "carousel",
+                  "filter": "carousel",
+                  "id": "",
+                  "classes": "eds-block-carousel",
+                  "autopauseDisabled": "false",
+                  "autoplay": "false"
+                }
+              }
+            }
+          }
+        },
+        {
           "title": "Columns",
           "id": "columns",
           "plugins": {
@@ -122,6 +203,75 @@
                 "template": {
                   "columns": "2",
                   "rows": "1"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Contentfragment",
+          "id": "contentfragment",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Contentfragment",
+                  "model": "contentfragment",
+                  "filter": "contentfragment",
+                  "id": "",
+                  "classes": "eds-block-contentfragment",
+                  "text": "Riverside Camping Australia Escape the hustle and bustle of city life and recharge with a couple of peaceful days and return with tons of memories of camping in the bush and experiences that will last a lifetime. Learn how to pitch a tent by the Siegel River, catch local cod, and spot unique Australian wildlife on this retreat. Or, you can sit back in the shade with a cool beverage and a book until it's too dark to read, then tell stories around a campfire.",
+                  "variationName": "master",
+                  "displayMode": "singleText",
+                  "fragmentPath": "/content/dam/wknd-shared/en/adventures/riverside-camping-australia/riverside-camping-australia",
+                  "elementNames": "gearList",
+                  "paragraphScope": "range"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Download",
+          "id": "download",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Download",
+                  "model": "download",
+                  "filter": "download",
+                  "id": "",
+                  "classes": "eds-block-download",
+                  "jcr:title": "Download PDF",
+                  "fileReference": "/content/dam/wknd-shared/en/magazine/western-australia/wa-camping-adobe.pdf",
+                  "inline": "false",
+                  "jcr:description": "<p>Get the Full Story</p>\r\n",
+                  "titleFromAsset": "false",
+                  "textIsRich": "true",
+                  "actionText": "Download PDF",
+                  "descriptionFromAsset": "false"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Experiencefragment",
+          "id": "experiencefragment",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Experiencefragment",
+                  "model": "experiencefragment",
+                  "filter": "experiencefragment",
+                  "id": "",
+                  "classes": "eds-block-experiencefragment",
+                  "fragmentVariationPath": "/content/experience-fragments/wknd/language-masters/en/contributors/kumar-selveraj/master"
                 }
               }
             }
@@ -152,6 +302,199 @@
                 "template": {
                   "name": "Hero",
                   "model": "hero"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Image list",
+          "id": "image-list",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Image list",
+                  "model": "image-list",
+                  "filter": "image-list",
+                  "id": "",
+                  "classes": "eds-block-image-list",
+                  "tagsMatch": "any",
+                  "orderBy": "title",
+                  "sortOrder": "asc",
+                  "childDepth": "1",
+                  "listFrom": "children"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Image",
+          "id": "image",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Image",
+                  "model": "image",
+                  "filter": "image",
+                  "id": "",
+                  "classes": "eds-block-image",
+                  "fileReference": "/content/dam/wknd-shared/en/adventures/climbing-new-zealand/adobestock-277768563.jpeg"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "List",
+          "id": "list",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "List",
+                  "model": "list",
+                  "filter": "list",
+                  "id": "",
+                  "classes": "eds-block-list",
+                  "showModificationDate": "true",
+                  "tagsMatch": "any",
+                  "linkItems": "true",
+                  "orderBy": "title",
+                  "parentPage": "/content/wknd/language-masters/en/magazine",
+                  "sortOrder": "desc",
+                  "maxItems": "4",
+                  "showDescription": "false",
+                  "childDepth": "1",
+                  "listFrom": "children"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Separator",
+          "id": "separator",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Separator",
+                  "model": "separator",
+                  "filter": "separator",
+                  "id": "",
+                  "classes": "eds-block-separator",
+                  "text": "Default Content"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Sharing",
+          "id": "sharing",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Sharing",
+                  "model": "sharing",
+                  "filter": "sharing",
+                  "id": "",
+                  "classes": "eds-block-sharing",
+                  "text": "Default Content"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Tabs",
+          "id": "tabs",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Tabs",
+                  "model": "tabs",
+                  "filter": "tabs",
+                  "id": "",
+                  "classes": "eds-block-tabs",
+                  "accessibilityLabel": "adventure trip details"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Teaser",
+          "id": "teaser",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Teaser",
+                  "model": "teaser",
+                  "filter": "teaser",
+                  "id": "",
+                  "classes": "eds-block-teaser",
+                  "jcr:title": "Fly Fishing the Amazon",
+                  "fileReference": "/content/dam/wknd-shared/en/magazine/fly-fishing-amazon/amazon-river-02.jpg",
+                  "actionsEnabled": "true",
+                  "pretitle": "Featured Article",
+                  "titleFromPage": "false",
+                  "descriptionFromPage": "false",
+                  "textIsRich": "true",
+                  "jcr:description": "Experience the Amazon like never before"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Text",
+          "id": "text",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Text",
+                  "model": "text",
+                  "filter": "text",
+                  "id": "",
+                  "classes": "eds-block-text",
+                  "text": "<blockquote>For 18 days we lived on a glacier, 50 miles by plane from the nearest anything...</blockquote>\r\n<p><u>Neil Provo</u></p>\r\n",
+                  "textIsRich": "true"
+                }
+              }
+            }
+          }
+        },
+        {
+          "title": "Title",
+          "id": "title",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Title",
+                  "model": "title",
+                  "filter": "title",
+                  "id": "",
+                  "classes": "eds-block-title",
+                  "type": "h5",
+                  "jcr:title": "SHARE THIS STORY"
                 }
               }
             }
