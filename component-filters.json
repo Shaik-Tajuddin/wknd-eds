@@ -15,7 +15,12 @@
       "hero",
       "cards",
       "columns",
-      "fragment"
+      "fragment",
+      "breadcrumb",
+      "carousel",
+      "contentfragment",
+      "sharing",
+      "tabs"
     ]
   },
   {
