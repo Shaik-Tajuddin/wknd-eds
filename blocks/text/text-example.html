@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Text — Universal Editor Demo</title>
+    <style>
+      .text {
+        margin: 28px auto;
+        max-width: 1200px;
+        padding: 0 16px;
+      }
+      
+      .text .text-inner {
+        background: #fff;
+        border-radius: 10px;
+        padding: 24px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 5%);
+      }
+      
+      .text .text-title h2 {
+        margin: 0 0 10px;
+        font-size: 1.6rem;
+        color: #0f172a;
+      }
+      
+      .text .text-text p {
+        color: #475569;
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+      
+      .text .text-cta {
+        margin-top: 16px;
+      }
+      
+      .text .text-cta a.brand-cta {
+        display: inline-block;
+        background: #f97316;
+        color: #fff;
+        font-weight: 700;
+        padding: 10px 18px;
+        border-radius: 6px;
+        text-decoration: none;
+      }
+      
+      .text.text-align-center {
+        text-align: center;
+      }
+      
+      .text.text-tone-emphasis .text-inner {
+        background: #0f172a;
+        color: #fff;
+        border-color: #334155;
+      }
+      
+      .text.text-tone-emphasis .text-title h2 {
+        color: #fff;
+      }
+      
+      .text.text-tone-emphasis .text-text p {
+        color: #cbd5e1;
+      }
+      
+    </style>
+  </head>
+  <body style="font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; padding:24px; background:#f8fafc;">
+    <main style="max-width:960px; margin:0 auto;">
+      <div class="block-example-variant-section" style="margin-bottom:32px; background:#fff; padding:24px; border-radius:8px; border:1px solid #e2e8f0; box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+        <h2 style="font-size:1.2rem; font-weight:700; margin-top:0; margin-bottom:4px; color:#0f172a;">Text Block</h2>
+        <p style="color:#64748b; font-size:0.85rem; margin-top:0; margin-bottom:20px;">JCR Path: <code>/content/wknd/language-masters/en/about-us</code></p>
+        <div class="text eds-block-text">
+          <div><div>demo-id</div></div>
+          <div><div><p><p><i>Meet our extraordinary travel guides. When you travel with a certified WKND guide you gain access to attractions and perspectives not found on the pages of a guide book.</i></p>
+</p></div></div>
+          <div><div><p>true</p></div></div>
+        </div>
+      </div>
+    </main>
+    <script>
+      (function() {
+        function getText(row) {
+          if (!row) return '';
+          const col = row.querySelector('div');
+          return col ? col.textContent.trim() : '';
+        }
+        function getHtml(row) {
+          if (!row) return '';
+          const col = row.querySelector('div');
+          return col ? col.innerHTML : '';
+        }
+        const block = document.querySelector('.text');
+        if (block) {
+          const rows = [...block.children];
+          const config = {
+            id: getText(rows[0]),
+            text: getHtml(rows[1]),
+            textIsRich: getHtml(rows[2]),
+          };
+          const inner = document.createElement('div');
+          inner.className = 'text-inner';
+          if (config.text) {
+            const d = document.createElement('div');
+            d.className = 'text-text';
+            d.innerHTML = config.text;
+            inner.appendChild(d);
+          }
+          if (config.textIsRich) {
+            const d = document.createElement('div');
+            d.className = 'text-textisrich';
+            d.innerHTML = config.textIsRich;
+            inner.appendChild(d);
+          }
+          block.innerHTML = '';
+          block.appendChild(inner);
+          if (config.id) block.id = config.id;
+        }
+      })();
+    </script>
+  </body>
+</html>

@@ -38,5 +38,17 @@
       "button",
       "title"
     ]
+  },
+  {
+    "id": "experiencefragment",
+    "components": []
+  },
+  {
+    "id": "text",
+    "components": []
+  },
+  {
+    "id": "title",
+    "components": []
   }
 ]

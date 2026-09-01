@@ -180,6 +180,59 @@
     ]
   },
   {
+    "id": "experiencefragment",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)",
+        "valueType": "string",
+        "value": "experiencefragment-section-1"
+      },
+      {
+        "component": "multiselect",
+        "name": "classes",
+        "label": "CSS Classes (style variants)",
+        "valueType": "string[]",
+        "options": [
+          {
+            "name": "Dark tone",
+            "value": "dark-tone"
+          },
+          {
+            "name": "Compact spacing",
+            "value": "compact"
+          },
+          {
+            "name": "Emphasis tone",
+            "value": "tone-emphasis"
+          },
+          {
+            "name": "Align center",
+            "value": "align-center"
+          },
+          {
+            "name": "Align right",
+            "value": "align-right"
+          }
+        ],
+        "value": [
+          "eds-block-experiencefragment"
+        ]
+      },
+      {
+        "component": "aem-content",
+        "name": "fragmentVariationPath",
+        "label": "FragmentVariationPath"
+      }
+    ]
+  },
+  {
     "id": "fragment",
     "fields": [
       {
@@ -212,6 +265,122 @@
         "value": "",
         "label": "Text",
         "valueType": "string"
+      }
+    ]
+  },
+  {
+    "id": "text",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)",
+        "valueType": "string",
+        "value": "text-section-1"
+      },
+      {
+        "component": "multiselect",
+        "name": "classes",
+        "label": "CSS Classes (style variants)",
+        "valueType": "string[]",
+        "options": [
+          {
+            "name": "Dark tone",
+            "value": "dark-tone"
+          },
+          {
+            "name": "Compact spacing",
+            "value": "compact"
+          },
+          {
+            "name": "Emphasis tone",
+            "value": "tone-emphasis"
+          },
+          {
+            "name": "Align center",
+            "value": "align-center"
+          },
+          {
+            "name": "Align right",
+            "value": "align-right"
+          }
+        ],
+        "value": [
+          "eds-block-text"
+        ]
+      },
+      {
+        "component": "richtext",
+        "name": "text",
+        "label": "Text"
+      },
+      {
+        "component": "richtext",
+        "name": "textIsRich",
+        "label": "TextIsRich"
+      }
+    ]
+  },
+  {
+    "id": "title",
+    "fields": [
+      {
+        "component": "tab",
+        "label": "General",
+        "name": "tabGeneral"
+      },
+      {
+        "component": "text",
+        "name": "id",
+        "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)",
+        "valueType": "string",
+        "value": "title-section-1"
+      },
+      {
+        "component": "multiselect",
+        "name": "classes",
+        "label": "CSS Classes (style variants)",
+        "valueType": "string[]",
+        "options": [
+          {
+            "name": "Dark tone",
+            "value": "dark-tone"
+          },
+          {
+            "name": "Compact spacing",
+            "value": "compact"
+          },
+          {
+            "name": "Emphasis tone",
+            "value": "tone-emphasis"
+          },
+          {
+            "name": "Align center",
+            "value": "align-center"
+          },
+          {
+            "name": "Align right",
+            "value": "align-right"
+          }
+        ],
+        "value": [
+          "eds-block-title"
+        ]
+      },
+      {
+        "component": "richtext",
+        "name": "jcr:title",
+        "label": "Jcr:title"
+      },
+      {
+        "component": "text",
+        "name": "type",
+        "label": "Type"
       }
     ]
   }
