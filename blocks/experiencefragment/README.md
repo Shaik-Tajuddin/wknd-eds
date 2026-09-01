@@ -1,6 +1,6 @@
 # Experiencefragment Block (`experiencefragment`)
 
-## 1. Purpose
+## 1. Purposes
 Renders the Experiencefragment block with responsive layout and Universal Editor authoring.
 Derived from AEM Component: `wknd/components/experiencefragment`.
 
