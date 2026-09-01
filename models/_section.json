@@ -13,7 +13,7 @@
       }
     }
   } ],
-  "models" : [ {
+  "models" : [ 
     "id" : "section",
     "fields" : [ {
       "component" : "text",
@@ -32,6 +32,6 @@
   } ],
   "filters" : [ {
     "id" : "section",
-    "components" : [ "text", "image", "button", "title", "hero", "cards", "columns", "fragment", "experiencefragment" ]
+    "components" : [ "text", "image", "button", "title", "hero", "cards", "columns", "fragment" ]
   } ]
 }
