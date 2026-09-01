@@ -15,8 +15,8 @@ Derived from AEM Component: `wknd/components/title`.
 ## 4. Fields / options
 | Field | Component | Row? | Description |
 |---|---|---|---|
-| `id` | text | Yes (row 0) | Optional HTML anchor ID |
-| `classes` | text (hidden) | No | Root class `eds-block-title` |
+| `id` | text | Yes (row 0) | Authorable unique block ID (page anchor & AI target) |
+| `classes` | multiselect | No | Authorable CSS variant classes (dark-tone, compact, ...) |
 | `jcr:title` | richtext | Yes (row 1) | JCR property `jcr:title` |
 | `type` | text | Yes (row 2) | JCR property `type` |
 

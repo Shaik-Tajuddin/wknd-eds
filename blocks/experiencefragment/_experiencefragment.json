@@ -11,12 +11,9 @@
               "name": "Experiencefragment",
               "model": "experiencefragment",
               "filter": "experiencefragment",
-              "id": "",
+              "id": "experiencefragment-section-1",
               "classes": "eds-block-experiencefragment",
-              "fragmentVariationPath": "/content/experience-fragments/wknd/language-masters/en/contributors/kumar-selveraj/master",
-              "nameText": "Kumar Selveraj",
-              "occupation": "Photographer | Surfer",
-              "socials": "Facebook|#selveraj\nInstagram|#selveraj\nTwitter|#selveraj"
+              "fragmentVariationPath": "/content/experience-fragments/wknd/language-masters/en/contributors/kumar-selveraj/master"
             }
           }
         }
@@ -28,14 +25,15 @@
       "id": "experiencefragment",
       "fields": [
         { "component": "tab", "label": "General", "name": "tabGeneral" },
-        { "component": "text", "name": "id", "label": "Block ID", "valueType": "string", "value": "" },
-        { "component": "text", "name": "classes", "label": "Block classes", "valueType": "string", "value": "eds-block-experiencefragment", "hidden": true, "readOnly": true },
-        { "component": "aem-content", "name": "fragmentVariationPath", "label": "Fragment variation path" },
-        { "component": "reference", "name": "image", "label": "Portrait", "valueType": "string" },
-        { "component": "text", "name": "nameText", "label": "Name", "valueType": "string" },
-        { "component": "text", "name": "occupation", "label": "Occupation", "valueType": "string" },
-        { "component": "text", "name": "socials", "label": "Socials (Label|url per line)", "valueType": "string", "raw": true },
-        { "component": "richtext", "name": "summary", "label": "Summary", "valueType": "string" }
+        { "component": "text", "name": "id", "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)", "valueType": "string", "value": "experiencefragment-section-1" },
+        { "component": "multiselect", "name": "classes", "label": "CSS Classes (style variants)", "valueType": "string[]", "options": [
+          { "name": "Dark tone", "value": "dark-tone" },
+          { "name": "Compact spacing", "value": "compact" },
+          { "name": "Emphasis tone", "value": "tone-emphasis" },
+          { "name": "Align center", "value": "align-center" },
+          { "name": "Align right", "value": "align-right" }
+        ], "value": ["eds-block-experiencefragment"] },
+        { "component": "aem-content", "name": "fragmentVariationPath", "label": "FragmentVariationPath" }
       ]
     }
   ],

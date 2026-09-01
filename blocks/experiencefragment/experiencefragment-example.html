@@ -3,131 +3,119 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="aem-author-origin" content="http://localhost:4502" />
-    <title>Experiencefragment — Contributor UI Demo</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Asar&family=Source+Sans+Pro:wght@300;400;600&display=swap" />
-    <link rel="stylesheet" href="./experiencefragment.css" />
+    <title>Experiencefragment — Universal Editor Demo</title>
     <style>
-      body {
-        margin: 0;
-        font-family: 'Source Sans Pro', 'Segoe UI', sans-serif;
-        background: #f7f7f7;
-        color: #202020;
-      }
-      .demo-shell {
+      .experiencefragment {
+        margin: 28px auto;
         max-width: 1200px;
-        margin: 0 auto;
-        padding: 2rem 1rem 3rem;
+        padding: 0 16px;
       }
-      .demo-shell h1 {
-        font-family: Asar, Georgia, serif;
-        font-weight: 400;
-        margin: 0 0 0.35rem;
+      
+      .experiencefragment .experiencefragment-inner {
+        background: #fff;
+        border-radius: 10px;
+        padding: 24px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 5%);
       }
-      .demo-shell .lede {
-        color: #696969;
-        margin: 0 0 1.75rem;
-        max-width: 48rem;
+      
+      .experiencefragment .experiencefragment-title h2 {
+        margin: 0 0 10px;
+        font-size: 1.6rem;
+        color: #0f172a;
       }
-      .status {
-        font-size: 0.85rem;
-        color: #696969;
-        margin-top: 1rem;
+      
+      .experiencefragment .experiencefragment-text p {
+        color: #475569;
+        font-size: 0.95rem;
+        line-height: 1.6;
       }
+      
+      .experiencefragment .experiencefragment-cta {
+        margin-top: 16px;
+      }
+      
+      .experiencefragment .experiencefragment-cta a.brand-cta {
+        display: inline-block;
+        background: #f97316;
+        color: #fff;
+        font-weight: 700;
+        padding: 10px 18px;
+        border-radius: 6px;
+        text-decoration: none;
+      }
+      
+      .experiencefragment.experiencefragment-align-center {
+        text-align: center;
+      }
+      
+      .experiencefragment.experiencefragment-tone-emphasis .experiencefragment-inner {
+        background: #0f172a;
+        color: #fff;
+        border-color: #334155;
+      }
+      
+      .experiencefragment.experiencefragment-tone-emphasis .experiencefragment-title h2 {
+        color: #fff;
+      }
+      
+      .experiencefragment.experiencefragment-tone-emphasis .experiencefragment-text p {
+        color: #cbd5e1;
+      }
+      
     </style>
   </head>
-  <body>
-    <main class="demo-shell">
-      <h1>Our Contributors</h1>
-      <p class="lede">Meet the outstanding individuals responsible for bringing you the most compelling stories across the globe.</p>
-
-      <!-- Expanded authored rows (preferred EDS shape) -->
-      <div class="experiencefragment eds-block-experiencefragment">
-        <div><div>kumar-selveraj</div></div>
-        <div><div><a href="/content/experience-fragments/wknd/language-masters/en/contributors/kumar-selveraj/master">/content/experience-fragments/wknd/language-masters/en/contributors/kumar-selveraj/master</a></div></div>
-        <div><div><img src="./_fixtures/kumar-selvaraj.jpg" alt="Kumar Selveraj" /></div></div>
-        <div><div>Kumar Selveraj</div></div>
-        <div><div>Photographer | Surfer</div></div>
-        <div><div>
-          <a href="#selveraj">Facebook</a>
-          <a href="#selveraj">Instagram</a>
-          <a href="#selveraj">Twitter</a>
-        </div></div>
-        <div><div></div></div>
+  <body style="font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; padding:24px; background:#f8fafc;">
+    <main style="max-width:960px; margin:0 auto;">
+      <div class="block-example-variant-section" style="margin-bottom:32px; background:#fff; padding:24px; border-radius:8px; border:1px solid #e2e8f0; box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+        <h2 style="font-size:1.2rem; font-weight:700; margin-top:0; margin-bottom:4px; color:#0f172a;">Experiencefragment Block</h2>
+        <p style="color:#64748b; font-size:0.85rem; margin-top:0; margin-bottom:20px;">JCR Path: <code>/content/wknd/language-masters/en/about-us</code></p>
+        <div class="experiencefragment eds-block-experiencefragment">
+          <div><div>demo-id</div></div>
+          <div><div><a href="/content/experience-fragments/wknd/language-masters/en/contributors/kumar-selveraj/master">/content/experience-fragments/wknd/language-masters/en/contributors/kumar-selveraj/master</a></div></div>
+        </div>
       </div>
-
-      <div class="experiencefragment eds-block-experiencefragment">
-        <div><div>stacey-roswells</div></div>
-        <div><div><a href="/content/experience-fragments/wknd/language-masters/en/contributors/stacey-roswells/master">/content/experience-fragments/wknd/language-masters/en/contributors/stacey-roswells/master</a></div></div>
-        <div><div></div></div>
-        <div><div>Stacey Roswells</div></div>
-        <div><div>Artist | Photographer | Traveler</div></div>
-        <div><div>
-          <a href="#roswells">Facebook</a>
-          <a href="#roswells">Instagram</a>
-          <a href="#roswells">Twitter</a>
-        </div></div>
-        <div><div></div></div>
-      </div>
-
-      <p class="status" id="demo-status">Decorating…</p>
     </main>
-
-    <script type="module">
-      // Lightweight local shims so the demo runs without the full EDS scripts tree.
-      const escapeHtml = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-      const escapeHtmlAttribute = escapeHtml;
-      const getTextFromBlockRow = (row) => row?.textContent?.trim() || '';
-      const getHtmlFromRow = (row) => {
-        const inner = row?.querySelector(':scope > div') || row;
-        return inner?.innerHTML?.trim() || '';
-      };
-      const replaceBlockRowsPreservingNestedBlocks = (block, inner) => {
-        block.innerHTML = '';
-        block.appendChild(inner);
-      };
-      const checkAndHandleNestedBlocks = async () => {};
-      const coerceAuthorClasses = (v) => v || '';
-      const franklinBlockRow = () => '';
-
-      // Patch import map via dynamic rewrite: import decorate after injecting helpers globally is hard,
-      // so duplicate the decorate entry by importing the real module with import map stub.
-      const helpersUrl = URL.createObjectURL(new Blob([`
-        export const escapeHtml = ${escapeHtml.toString()};
-        export const escapeHtmlAttribute = ${escapeHtmlAttribute.toString()};
-        export const getTextFromBlockRow = ${getTextFromBlockRow.toString()};
-        export const getHtmlFromRow = ${getHtmlFromRow.toString()};
-        export const replaceBlockRowsPreservingNestedBlocks = ${replaceBlockRowsPreservingNestedBlocks.toString()};
-        export const checkAndHandleNestedBlocks = ${checkAndHandleNestedBlocks.toString()};
-        export const coerceAuthorClasses = ${coerceAuthorClasses.toString()};
-        export const franklinBlockRow = ${franklinBlockRow.toString()};
-      `], { type: 'text/javascript' }));
-
-      const jsSource = await fetch('./experiencefragment.js').then((r) => r.text());
-      const rewritten = jsSource.replace(
-        /from ['"]\.\.\/\.\.\/scripts\/utilities\/block-helpers\.js['"]/,
-        `from '${helpersUrl}'`,
-      );
-      const modUrl = URL.createObjectURL(new Blob([rewritten], { type: 'text/javascript' }));
-      const { default: decorate } = await import(modUrl);
-
-      const blocks = [...document.querySelectorAll('.experiencefragment')];
-      try {
-        for (const block of blocks) {
-          await decorate(block);
+    <script>
+      (function() {
+        function getText(row) {
+          if (!row) return '';
+          const col = row.querySelector('div');
+          return col ? col.textContent.trim() : '';
         }
-        let socialClicks = 0;
-        document.addEventListener('experiencefragment:social', (e) => {
-          socialClicks += 1;
-          document.getElementById('demo-status').textContent =
-            `Decorated ${blocks.length} card(s). Social interactions: ${socialClicks} (${e.detail.label}).`;
-        });
-        document.getElementById('demo-status').textContent =
-          `Decorated ${blocks.length} card(s). Click a social icon to verify behavior.`;
-      } catch (err) {
-        document.getElementById('demo-status').textContent = `Decorate failed: ${err.message}`;
-        console.error(err);
-      }
+        function getHtml(row) {
+          if (!row) return '';
+          const col = row.querySelector('div');
+          return col ? col.innerHTML : '';
+        }
+        const block = document.querySelector('.experiencefragment');
+        if (block) {
+          const rows = [...block.children];
+          const config = {
+            id: getText(rows[0]),
+            fragmentVariationPath: rows[1]?.querySelector('a') ? rows[1].querySelector('a').getAttribute('href') : getText(rows[1]),
+          };
+          const inner = document.createElement('div');
+          inner.className = 'experiencefragment-inner';
+          if (config.fragmentVariationPath) {
+            const a = document.createElement('a');
+            a.href = config.fragmentVariationPath;
+            a.className = 'brand-cta';
+            a.style.display = 'inline-block';
+            a.style.marginTop = '12px';
+            a.style.padding = '8px 16px';
+            a.style.background = '#f97316';
+            a.style.color = '#fff';
+            a.style.textDecoration = 'none';
+            a.style.borderRadius = '4px';
+            a.textContent = 'Explore';
+            inner.appendChild(a);
+          }
+          block.innerHTML = '';
+          block.appendChild(inner);
+          if (config.id) block.id = config.id;
+        }
+      })();
     </script>
   </body>
 </html>

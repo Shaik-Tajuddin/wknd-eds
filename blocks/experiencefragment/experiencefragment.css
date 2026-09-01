@@ -1,219 +1,102 @@
-/* experiencefragment — WKND contributor card, scoped mobile-first */
-
+/* experiencefragment — scoped mobile-first styles */
 .experiencefragment {
-  --xf-accent: #ffea00;
-  --xf-ink: #202020;
-  --xf-muted: #696969;
-  --xf-surface: transparent;
-  --xf-social: #202020;
-  --xf-social-hover: #000;
-  --xf-radius-image: 50%;
-  --xf-image-size: 164px;
-  --xf-transition: 180ms ease;
-
   display: block;
-  color: var(--xf-ink);
-  background: var(--xf-surface);
-  text-align: center;
-  padding: 0.5em 0.75rem 1em;
+  padding: var(--space-s, 16px);
+  background: var(--color-base-background, #ffffff);
+  color: var(--color-base-text, #1e293b);
+  border-radius: 8px;
 }
 
-.experiencefragment-group {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.5rem 1rem;
-  width: 100%;
-  margin: 0 auto 1.5rem;
-  padding: 0;
-  list-style: none;
-}
-
-.experiencefragment--contributor,
-.experiencefragment-group .experiencefragment {
-  max-width: 22rem;
-  margin-inline: auto;
-}
-
-.experiencefragment-inner--contributor {
+.experiencefragment-inner {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 0.75rem;
+  gap: var(--space-s, 14px);
 }
 
-.experiencefragment-media {
-  position: relative;
-  width: var(--xf-image-size);
-  height: var(--xf-image-size);
-  border-radius: var(--xf-radius-image);
-  overflow: hidden;
-  background: #ebebeb;
-}
-
-.experiencefragment-media picture,
-.experiencefragment-media img,
-.experiencefragment-image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: var(--xf-radius-image);
-  display: block;
-}
-
-.experiencefragment-image {
-  opacity: 0;
-  transform: scale(1.04);
-  transition: opacity 320ms ease, transform 320ms ease;
-}
-
-.experiencefragment-image.is-loaded {
-  opacity: 1;
-  transform: scale(1);
-}
-
-.experiencefragment-image.is-error {
-  opacity: 0.35;
-}
-
-.experiencefragment-body {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.25rem;
-  width: 100%;
-}
-
-.experiencefragment-name {
-  margin: 0;
-  font-family: Asar, Georgia, 'Times New Roman', serif;
-  font-size: 1.35rem;
-  font-weight: 400;
+.experiencefragment-title h2,
+.experiencefragment-title p {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-heading, #0f172a);
   line-height: 1.25;
-  color: var(--xf-ink);
 }
 
-.experiencefragment-occupation {
-  margin: 0;
-  font-family: 'Source Sans Pro', 'Segoe UI', sans-serif;
-  font-size: 0.95rem;
-  font-weight: 400;
-  letter-spacing: 0.01em;
-  color: var(--xf-muted);
+.experiencefragment-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary, #475569);
 }
 
-.experiencefragment-summary {
-  margin-top: 0.5rem;
-  max-width: 28ch;
-  font-size: 0.9rem;
-  line-height: 1.5;
-  color: var(--xf-muted);
-}
-
-.experiencefragment-summary p {
-  margin: 0;
-}
-
-.experiencefragment-socials {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 0.35rem;
-  list-style: none;
-  margin: 0.85rem 0 0;
-  padding: 0;
-}
-
-.experiencefragment-social {
+.experiencefragment-cta .brand-cta {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  width: 2.25rem;
-  height: 2.25rem;
-  border-radius: 999px;
-  color: var(--xf-social);
+  gap: 8px;
+  padding: 10px 20px;
+  background: var(--color-primary, #38bdf8);
+  color: #090d16;
   text-decoration: none;
-  transition: transform var(--xf-transition), background-color var(--xf-transition), color var(--xf-transition);
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
 }
 
-.experiencefragment-social svg {
-  width: 1.1rem;
-  height: 1.1rem;
+.experiencefragment-cta .brand-cta:hover {
+  background: var(--color-primary-hover, #0ea5e9);
+  transform: translateY(-1px);
 }
 
-.experiencefragment-social:hover,
-.experiencefragment-social:focus-visible {
-  background: var(--xf-accent);
-  color: var(--xf-social-hover);
-  transform: translateY(-2px);
-  outline: none;
+.experiencefragment.experiencefragment-align-center {
+  text-align: center;
+}
+.experiencefragment.experiencefragment-align-center .experiencefragment-cta {
+  display: flex;
+  justify-content: center;
 }
 
-.experiencefragment-social.is-pressed {
-  transform: scale(0.94);
+.experiencefragment.experiencefragment-align-right {
+  text-align: right;
+}
+.experiencefragment.experiencefragment-align-right .experiencefragment-cta {
+  display: flex;
+  justify-content: flex-end;
 }
 
-.experiencefragment-fallback-link {
-  margin-top: 0.75rem;
-  color: var(--xf-ink);
-  font-size: 0.875rem;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+.experiencefragment.experiencefragment-tone-emphasis {
+  background-color: var(--color-surface-emphasis, #f0f9ff);
+  border: 1px solid rgba(56, 189, 248, 0.35);
 }
 
-.experiencefragment--pending-enter {
-  opacity: 0;
-  transform: translateY(12px);
+/* Authorable page-instance overrides (cssClass & blockId from UE model) */
+.experiencefragment.dark-tone {
+  background: #0f172a;
+  color: #e2e8f0;
 }
 
-.experiencefragment.is-visible {
-  opacity: 1;
-  transform: none;
-  transition: opacity 420ms ease, transform 420ms ease;
+.experiencefragment.compact {
+  padding: 8px;
+  margin: 12px auto;
 }
 
-.experiencefragment--contributor:hover .experiencefragment-media {
-  box-shadow: 0 0 0 3px var(--xf-accent);
+/* #<blockId> page-specific anchor overrides */
+.experiencefragment[id] {
+  scroll-margin-top: 96px;
 }
 
-@media (min-width: 600px) {
-  .experiencefragment-group {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2rem 1.25rem;
-  }
-}
-
-@media (min-width: 900px) {
-  .experiencefragment-group {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    max-width: 1200px;
-  }
-
+@media (min-width: 768px) {
   .experiencefragment {
-    padding-top: 0.5em;
-    padding-bottom: 1em;
+    padding: var(--space-m, 24px);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .experiencefragment,
-  .experiencefragment-image,
-  .experiencefragment-social,
-  .experiencefragment.is-visible {
+  .experiencefragment * {
     transition: none !important;
-    transform: none !important;
-  }
-
-  .experiencefragment-image {
-    opacity: 1;
   }
 }
 
 @media print {
   .experiencefragment {
-    break-inside: avoid;
-  }
-
-  .experiencefragment-socials {
-    display: none;
+    page-break-inside: avoid;
   }
 }

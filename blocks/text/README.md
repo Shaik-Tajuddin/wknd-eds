@@ -15,8 +15,8 @@ Derived from AEM Component: `wknd/components/text`.
 ## 4. Fields / options
 | Field | Component | Row? | Description |
 |---|---|---|---|
-| `id` | text | Yes (row 0) | Optional HTML anchor ID |
-| `classes` | text (hidden) | No | Root class `eds-block-text` |
+| `id` | text | Yes (row 0) | Authorable unique block ID (page anchor & AI target) |
+| `classes` | multiselect | No | Authorable CSS variant classes (dark-tone, compact, ...) |
 | `text` | richtext | Yes (row 1) | JCR property `text` |
 | `textIsRich` | richtext | Yes (row 2) | JCR property `textIsRich` |
 
