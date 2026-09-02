@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Download — Universal Editor Demo</title>
+    <style>
+      .download {
+        margin: 28px auto;
+        max-width: 1200px;
+        padding: 0 16px;
+      }
+      
+      .download .download-inner {
+        background: #fff;
+        border-radius: 10px;
+        padding: 24px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 5%);
+      }
+      
+      .download .download-title h2 {
+        margin: 0 0 10px;
+        font-size: 1.6rem;
+        color: #0f172a;
+      }
+      
+      .download .download-text p {
+        color: #475569;
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+      
+      .download .download-cta {
+        margin-top: 16px;
+      }
+      
+      .download .download-cta a.brand-cta {
+        display: inline-block;
+        background: #f97316;
+        color: #fff;
+        font-weight: 700;
+        padding: 10px 18px;
+        border-radius: 6px;
+        text-decoration: none;
+      }
+      
+      .download.download-align-center {
+        text-align: center;
+      }
+      
+      .download.download-tone-emphasis .download-inner {
+        background: #0f172a;
+        color: #fff;
+        border-color: #334155;
+      }
+      
+      .download.download-tone-emphasis .download-title h2 {
+        color: #fff;
+      }
+      
+      .download.download-tone-emphasis .download-text p {
+        color: #cbd5e1;
+      }
+      
+    </style>
+  </head>
+  <body style="font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; padding:24px; background:#f8fafc;">
+    <main style="max-width:960px; margin:0 auto;">
+      <div class="block-example-variant-section" style="margin-bottom:32px; background:#fff; padding:24px; border-radius:8px; border:1px solid #e2e8f0; box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+        <h2 style="font-size:1.2rem; font-weight:700; margin-top:0; margin-bottom:4px; color:#0f172a;">Download Block</h2>
+        <p style="color:#64748b; font-size:0.85rem; margin-top:0; margin-bottom:20px;">JCR Path: <code>/content/wknd/language-masters/en/magazine/western-australia</code></p>
+        <div class="download eds-block-download">
+          <div><div>demo-id</div></div>
+          <div><div><p>Download PDF</p></div></div>
+          <div><div><p>/content/dam/wknd-shared/en/magazine/western-australia/wa-camping-adobe.pdf</p></div></div>
+          <div><div><p>false</p></div></div>
+          <div><div><p><p>Get the Full Story</p>
+</p></div></div>
+          <div><div><p>false</p></div></div>
+          <div><div><p>true</p></div></div>
+          <div><div><p>Download PDF</p></div></div>
+          <div><div><p>false</p></div></div>
+        </div>
+      </div>
+    </main>
+    <script>
+      (function() {
+        function getText(row) {
+          if (!row) return '';
+          const col = row.querySelector('div');
+          return col ? col.textContent.trim() : '';
+        }
+        function getHtml(row) {
+          if (!row) return '';
+          const col = row.querySelector('div');
+          return col ? col.innerHTML : '';
+        }
+        const block = document.querySelector('.download');
+        if (block) {
+          const rows = [...block.children];
+          const config = {
+            id: getText(rows[0]),
+            jcr:title: getHtml(rows[1]),
+            fileReference: getHtml(rows[2]),
+            inline: getHtml(rows[3]),
+            jcr:description: getHtml(rows[4]),
+            titleFromAsset: getHtml(rows[5]),
+            textIsRich: getHtml(rows[6]),
+            actionText: getHtml(rows[7]),
+            descriptionFromAsset: getHtml(rows[8]),
+          };
+          const inner = document.createElement('div');
+          inner.className = 'download-inner';
+          if (config.jcr:title) {
+            const d = document.createElement('div');
+            d.className = 'download-jcr:title';
+            d.innerHTML = config.jcr:title;
+            inner.appendChild(d);
+          }
+          if (config.fileReference) {
+            const img = document.createElement('img');
+            img.src = config.fileReference;
+            img.alt = 'Download';
+            img.className = 'download-image';
+            img.style.maxWidth = '100%';
+            img.style.height = 'auto';
+            inner.appendChild(img);
+          }
+          if (config.inline) {
+            const d = document.createElement('div');
+            d.className = 'download-inline';
+            d.innerHTML = config.inline;
+            inner.appendChild(d);
+          }
+          if (config.jcr:description) {
+            const d = document.createElement('div');
+            d.className = 'download-jcr:description';
+            d.innerHTML = config.jcr:description;
+            inner.appendChild(d);
+          }
+          if (config.titleFromAsset) {
+            const d = document.createElement('div');
+            d.className = 'download-titlefromasset';
+            d.innerHTML = config.titleFromAsset;
+            inner.appendChild(d);
+          }
+          if (config.textIsRich) {
+            const d = document.createElement('div');
+            d.className = 'download-textisrich';
+            d.innerHTML = config.textIsRich;
+            inner.appendChild(d);
+          }
+          if (config.actionText) {
+            const d = document.createElement('div');
+            d.className = 'download-actiontext';
+            d.innerHTML = config.actionText;
+            inner.appendChild(d);
+          }
+          if (config.descriptionFromAsset) {
+            const d = document.createElement('div');
+            d.className = 'download-descriptionfromasset';
+            d.innerHTML = config.descriptionFromAsset;
+            inner.appendChild(d);
+          }
+          block.innerHTML = '';
+          block.appendChild(inner);
+          if (config.id) block.id = config.id;
+        }
+      })();
+    </script>
+  </body>
+</html>

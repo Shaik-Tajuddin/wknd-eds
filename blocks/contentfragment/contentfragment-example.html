@@ -5,62 +5,109 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Contentfragment — Universal Editor Demo</title>
     <style>
+      /* contentfragment — scoped mobile-first styles */
       .contentfragment {
-        margin: 28px auto;
-        max-width: 1200px;
-        padding: 0 16px;
+        display: block;
+        padding: var(--space-s, 16px);
+        background: var(--color-base-background, #fff);
+        color: var(--color-base-text, #1e293b);
+        border-radius: 8px;
       }
       
-      .contentfragment .contentfragment-inner {
-        background: #fff;
-        border-radius: 10px;
-        padding: 24px;
-        border: 1px solid #e2e8f0;
-        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 5%);
+      .contentfragment-inner {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-s, 14px);
       }
       
-      .contentfragment .contentfragment-title h2 {
-        margin: 0 0 10px;
-        font-size: 1.6rem;
-        color: #0f172a;
-      }
-      
-      .contentfragment .contentfragment-text p {
-        color: #475569;
-        font-size: 0.95rem;
-        line-height: 1.6;
-      }
-      
-      .contentfragment .contentfragment-cta {
-        margin-top: 16px;
-      }
-      
-      .contentfragment .contentfragment-cta a.brand-cta {
-        display: inline-block;
-        background: #f97316;
-        color: #fff;
+      .contentfragment-title h2,
+      .contentfragment-title p {
+        font-size: 1.5rem;
         font-weight: 700;
-        padding: 10px 18px;
-        border-radius: 6px;
+        color: var(--color-heading, #0f172a);
+        line-height: 1.25;
+      }
+      
+      .contentfragment-text p {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: var(--color-text-secondary, #475569);
+      }
+      
+      .contentfragment-cta .brand-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 20px;
+        background: var(--color-primary, #38bdf8);
+        color: #090d16;
         text-decoration: none;
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition: all 0.2s ease;
+      }
+      
+      .contentfragment-cta .brand-cta:hover {
+        background: var(--color-primary-hover, #0ea5e9);
+        transform: translateY(-1px);
       }
       
       .contentfragment.contentfragment-align-center {
         text-align: center;
       }
       
-      .contentfragment.contentfragment-tone-emphasis .contentfragment-inner {
+      .contentfragment.contentfragment-align-center .contentfragment-cta {
+        display: flex;
+        justify-content: center;
+      }
+      
+      .contentfragment.contentfragment-align-right {
+        text-align: right;
+      }
+      
+      .contentfragment.contentfragment-align-right .contentfragment-cta {
+        display: flex;
+        justify-content: flex-end;
+      }
+      
+      .contentfragment.contentfragment-tone-emphasis {
+        background-color: var(--color-surface-emphasis, #f0f9ff);
+        border: 1px solid rgb(56 189 248 / 35%);
+      }
+      
+      /* Authorable page-instance overrides (cssClass & blockId from UE model) */
+      .contentfragment.dark-tone {
         background: #0f172a;
-        color: #fff;
-        border-color: #334155;
+        color: #e2e8f0;
       }
       
-      .contentfragment.contentfragment-tone-emphasis .contentfragment-title h2 {
-        color: #fff;
+      .contentfragment.compact {
+        padding: 8px;
+        margin: 12px auto;
       }
       
-      .contentfragment.contentfragment-tone-emphasis .contentfragment-text p {
-        color: #cbd5e1;
+      /* #<blockId> page-specific anchor overrides */
+      .contentfragment[id] {
+        scroll-margin-top: 96px;
+      }
+      
+      @media (width >= 768px) {
+        .contentfragment {
+          padding: var(--space-m, 24px);
+        }
+      }
+      
+      @media (prefers-reduced-motion: reduce) {
+        .contentfragment * {
+          transition: none !important;
+        }
+      }
+      
+      @media print {
+        .contentfragment {
+          break-inside: avoid;
+        }
       }
       
     </style>
@@ -69,15 +116,15 @@
     <main style="max-width:960px; margin:0 auto;">
       <div class="block-example-variant-section" style="margin-bottom:32px; background:#fff; padding:24px; border-radius:8px; border:1px solid #e2e8f0; box-shadow:0 1px 3px rgba(0,0,0,0.05);">
         <h2 style="font-size:1.2rem; font-weight:700; margin-top:0; margin-bottom:4px; color:#0f172a;">Contentfragment Block</h2>
-        <p style="color:#64748b; font-size:0.85rem; margin-top:0; margin-bottom:20px;">JCR Path: <code>/content/wknd/language-masters/en/adventures/ski-touring-mont-blanc</code></p>
+        <p style="color:#64748b; font-size:0.85rem; margin-top:0; margin-bottom:20px;">JCR Path: <code>/content/wknd/language-masters/en/adventures/riverside-camping-australia</code></p>
         <div class="contentfragment eds-block-contentfragment">
           <div><div>demo-id</div></div>
-          <div><div><p>Ski Touring Mont Blanc When choosing clothing for ski touring you want to think light, warm, and versatile. Weather can change from warm and sunny in the afternoon to frigid bone-chilling temperatures in the evening. Be prepared to switch from carrying most of your clothes and gear in your rucksack to avoid the heat to wearing nearly everything you have to keep warm! Preparing for the unpredictable conditions is definitely part of the adventure! Headwear: warm hat, sun-cap, or wide-brim hat for sun protection, ski helmet, snow cap/beanie. An outer shell jacket made of waterproof and breathable material like Gore-Tex. One with a hood is preferable to avoid letting snow inside. Multiple layers of thin fleece - rather than a single thick layer. Multiple layers allow for easy adding or removing of layers depending on the temperature and activity. Insulation layer like a down or Primaloft jacket is a good item to have ready to wear in the event of cold weather, it can live in your rucksack as a spare layer and can come in very handy for sudden changes in the weather. A pair of thermal base layer pants under a shell. As with all ski touring trips, you’ll want to go with all-mountain/freeride skis, ski touring boots and ski touring bindings. Dedicated ski touring boots or hybrid freeride boots are required for all touring trips to make it easier and more comfortable to walk uphill.</p></div></div>
+          <div><div><p>Riverside Camping Australia Escape the hustle and bustle of city life and recharge with a couple of peaceful days and return with tons of memories of camping in the bush and experiences that will last a lifetime. Learn how to pitch a tent by the Siegel River, catch local cod, and spot unique Australian wildlife on this retreat. Or, you can sit back in the shade with a cool beverage and a book until it's too dark to read, then tell stories around a campfire.</p></div></div>
           <div><div><p>master</p></div></div>
           <div><div><p>singleText</p></div></div>
-          <div><div><a href="/content/dam/wknd-shared/en/adventures/ski-touring-mont-blanc/ski-touring-mont-blanc">/content/dam/wknd-shared/en/adventures/ski-touring-mont-blanc/ski-touring-mont-blanc</a></div></div>
-          <div><div><p>range</p></div></div>
+          <div><div><a href="/content/dam/wknd-shared/en/adventures/riverside-camping-australia/riverside-camping-australia">/content/dam/wknd-shared/en/adventures/riverside-camping-australia/riverside-camping-australia</a></div></div>
           <div><div><p>gearList</p></div></div>
+          <div><div><p>range</p></div></div>
         </div>
       </div>
     </main>
@@ -102,8 +149,8 @@
             variationName: getHtml(rows[2]),
             displayMode: getHtml(rows[3]),
             fragmentPath: rows[4]?.querySelector('a') ? rows[4].querySelector('a').getAttribute('href') : getText(rows[4]),
-            paragraphScope: getHtml(rows[5]),
-            elementNames: getHtml(rows[6]),
+            elementNames: getHtml(rows[5]),
+            paragraphScope: getHtml(rows[6]),
           };
           const inner = document.createElement('div');
           inner.className = 'contentfragment-inner';
@@ -139,16 +186,16 @@
             a.textContent = 'Explore';
             inner.appendChild(a);
           }
-          if (config.paragraphScope) {
-            const d = document.createElement('div');
-            d.className = 'contentfragment-paragraphscope';
-            d.innerHTML = config.paragraphScope;
-            inner.appendChild(d);
-          }
           if (config.elementNames) {
             const d = document.createElement('div');
             d.className = 'contentfragment-elementnames';
             d.innerHTML = config.elementNames;
+            inner.appendChild(d);
+          }
+          if (config.paragraphScope) {
+            const d = document.createElement('div');
+            d.className = 'contentfragment-paragraphscope';
+            d.innerHTML = config.paragraphScope;
             inner.appendChild(d);
           }
           block.innerHTML = '';

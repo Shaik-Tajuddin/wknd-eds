@@ -13,12 +13,12 @@
               "filter": "contentfragment",
               "id": "contentfragment-section-1",
               "classes": "eds-block-contentfragment",
-              "text": "Ski Touring Mont Blanc When choosing clothing for ski touring you want to think light, warm, and versatile. Weather can change from warm and sunny in the afternoon to frigid bone-chilling temperatures in the evening. Be prepared to switch from carrying most of your clothes and gear in your rucksack to avoid the heat to wearing nearly everything you have to keep warm! Preparing for the unpredictable conditions is definitely part of the adventure! Headwear: warm hat, sun-cap, or wide-brim hat for sun protection, ski helmet, snow cap/beanie. An outer shell jacket made of waterproof and breathable material like Gore-Tex. One with a hood is preferable to avoid letting snow inside. Multiple layers of thin fleece - rather than a single thick layer. Multiple layers allow for easy adding or removing of layers depending on the temperature and activity. Insulation layer like a down or Primaloft jacket is a good item to have ready to wear in the event of cold weather, it can live in your rucksack as a spare layer and can come in very handy for sudden changes in the weather. A pair of thermal base layer pants under a shell. As with all ski touring trips, you’ll want to go with all-mountain/freeride skis, ski touring boots and ski touring bindings. Dedicated ski touring boots or hybrid freeride boots are required for all touring trips to make it easier and more comfortable to walk uphill.",
+              "text": "Riverside Camping Australia Escape the hustle and bustle of city life and recharge with a couple of peaceful days and return with tons of memories of camping in the bush and experiences that will last a lifetime. Learn how to pitch a tent by the Siegel River, catch local cod, and spot unique Australian wildlife on this retreat. Or, you can sit back in the shade with a cool beverage and a book until it's too dark to read, then tell stories around a campfire.",
               "variationName": "master",
               "displayMode": "singleText",
-              "fragmentPath": "/content/dam/wknd-shared/en/adventures/ski-touring-mont-blanc/ski-touring-mont-blanc",
-              "paragraphScope": "range",
-              "elementNames": "gearList"
+              "fragmentPath": "/content/dam/wknd-shared/en/adventures/riverside-camping-australia/riverside-camping-australia",
+              "elementNames": "gearList",
+              "paragraphScope": "range"
             }
           }
         }
@@ -42,8 +42,8 @@
         { "component": "text", "name": "variationName", "label": "VariationName" },
         { "component": "text", "name": "displayMode", "label": "DisplayMode" },
         { "component": "aem-content", "name": "fragmentPath", "label": "FragmentPath" },
-        { "component": "text", "name": "paragraphScope", "label": "ParagraphScope" },
-        { "component": "text", "name": "elementNames", "label": "ElementNames" }
+        { "component": "text", "name": "elementNames", "label": "ElementNames" },
+        { "component": "text", "name": "paragraphScope", "label": "ParagraphScope" }
       ]
     }
   ],

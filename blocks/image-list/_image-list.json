@@ -1,0 +1,51 @@
+{
+  "definitions": [
+    {
+      "title": "Image list",
+      "id": "image-list",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": {
+              "name": "Image list",
+              "model": "image-list",
+              "filter": "image-list",
+              "id": "image-list-section-1",
+              "classes": "eds-block-image-list",
+              "tagsMatch": "any",
+              "orderBy": "title",
+              "sortOrder": "asc",
+              "childDepth": "1",
+              "listFrom": "tags"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "image-list",
+      "fields": [
+        { "component": "tab", "label": "General", "name": "tabGeneral" },
+        { "component": "text", "name": "id", "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)", "valueType": "string", "value": "image-list-section-1" },
+        { "component": "multiselect", "name": "classes", "label": "CSS Classes (style variants)", "valueType": "string[]", "options": [
+          { "name": "Dark tone", "value": "dark-tone" },
+          { "name": "Compact spacing", "value": "compact" },
+          { "name": "Emphasis tone", "value": "tone-emphasis" },
+          { "name": "Align center", "value": "align-center" },
+          { "name": "Align right", "value": "align-right" }
+        ], "value": ["eds-block-image-list"] },
+        { "component": "text", "name": "tagsMatch", "label": "TagsMatch" },
+        { "component": "text", "name": "orderBy", "label": "OrderBy" },
+        { "component": "text", "name": "sortOrder", "label": "SortOrder" },
+        { "component": "text", "name": "childDepth", "label": "ChildDepth" },
+        { "component": "text", "name": "listFrom", "label": "ListFrom" }
+      ]
+    }
+  ],
+  "filters": [
+    { "id": "image-list", "components": [] }
+  ]
+}

@@ -5,62 +5,109 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Carousel — Universal Editor Demo</title>
     <style>
+      /* carousel — scoped mobile-first styles */
       .carousel {
-        margin: 28px auto;
-        max-width: 1200px;
-        padding: 0 16px;
+        display: block;
+        padding: var(--space-s, 16px);
+        background: var(--color-base-background, #fff);
+        color: var(--color-base-text, #1e293b);
+        border-radius: 8px;
       }
       
-      .carousel .carousel-inner {
-        background: #fff;
-        border-radius: 10px;
-        padding: 24px;
-        border: 1px solid #e2e8f0;
-        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 5%);
+      .carousel-inner {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-s, 14px);
       }
       
-      .carousel .carousel-title h2 {
-        margin: 0 0 10px;
-        font-size: 1.6rem;
-        color: #0f172a;
-      }
-      
-      .carousel .carousel-text p {
-        color: #475569;
-        font-size: 0.95rem;
-        line-height: 1.6;
-      }
-      
-      .carousel .carousel-cta {
-        margin-top: 16px;
-      }
-      
-      .carousel .carousel-cta a.brand-cta {
-        display: inline-block;
-        background: #f97316;
-        color: #fff;
+      .carousel-title h2,
+      .carousel-title p {
+        font-size: 1.5rem;
         font-weight: 700;
-        padding: 10px 18px;
-        border-radius: 6px;
+        color: var(--color-heading, #0f172a);
+        line-height: 1.25;
+      }
+      
+      .carousel-text p {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: var(--color-text-secondary, #475569);
+      }
+      
+      .carousel-cta .brand-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 20px;
+        background: var(--color-primary, #38bdf8);
+        color: #090d16;
         text-decoration: none;
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition: all 0.2s ease;
+      }
+      
+      .carousel-cta .brand-cta:hover {
+        background: var(--color-primary-hover, #0ea5e9);
+        transform: translateY(-1px);
       }
       
       .carousel.carousel-align-center {
         text-align: center;
       }
       
-      .carousel.carousel-tone-emphasis .carousel-inner {
+      .carousel.carousel-align-center .carousel-cta {
+        display: flex;
+        justify-content: center;
+      }
+      
+      .carousel.carousel-align-right {
+        text-align: right;
+      }
+      
+      .carousel.carousel-align-right .carousel-cta {
+        display: flex;
+        justify-content: flex-end;
+      }
+      
+      .carousel.carousel-tone-emphasis {
+        background-color: var(--color-surface-emphasis, #f0f9ff);
+        border: 1px solid rgb(56 189 248 / 35%);
+      }
+      
+      /* Authorable page-instance overrides (cssClass & blockId from UE model) */
+      .carousel.dark-tone {
         background: #0f172a;
-        color: #fff;
-        border-color: #334155;
+        color: #e2e8f0;
       }
       
-      .carousel.carousel-tone-emphasis .carousel-title h2 {
-        color: #fff;
+      .carousel.compact {
+        padding: 8px;
+        margin: 12px auto;
       }
       
-      .carousel.carousel-tone-emphasis .carousel-text p {
-        color: #cbd5e1;
+      /* #<blockId> page-specific anchor overrides */
+      .carousel[id] {
+        scroll-margin-top: 96px;
+      }
+      
+      @media (width >= 768px) {
+        .carousel {
+          padding: var(--space-m, 24px);
+        }
+      }
+      
+      @media (prefers-reduced-motion: reduce) {
+        .carousel * {
+          transition: none !important;
+        }
+      }
+      
+      @media print {
+        .carousel {
+          break-inside: avoid;
+        }
       }
       
     </style>
@@ -69,7 +116,7 @@
     <main style="max-width:960px; margin:0 auto;">
       <div class="block-example-variant-section" style="margin-bottom:32px; background:#fff; padding:24px; border-radius:8px; border:1px solid #e2e8f0; box-shadow:0 1px 3px rgba(0,0,0,0.05);">
         <h2 style="font-size:1.2rem; font-weight:700; margin-top:0; margin-bottom:4px; color:#0f172a;">Carousel Block</h2>
-        <p style="color:#64748b; font-size:0.85rem; margin-top:0; margin-bottom:20px;">JCR Path: <code>/content/wknd/language-masters/en/adventures/ski-touring-mont-blanc</code></p>
+        <p style="color:#64748b; font-size:0.85rem; margin-top:0; margin-bottom:20px;">JCR Path: <code>/content/wknd/language-masters/en/adventures/riverside-camping-australia</code></p>
         <div class="carousel eds-block-carousel">
           <div><div>demo-id</div></div>
           <div><div><p>false</p></div></div>

@@ -13,12 +13,7 @@
               "filter": "image",
               "id": "image-section-1",
               "classes": "eds-block-image",
-              "fileReference": "/content/dam/wknd-shared/en/activities/hiking/alpinists-himalayas.jpg",
-              "displayPopupTitle": "true",
-              "titleValueFromDAM": "true",
-              "isDecorative": "false",
-              "altValueFromDAM": "true",
-              "imageCrop": "0,199,1127,738"
+              "fileReference": "/content/dam/wknd/en/site/not-found.jpg"
             }
           }
         }
@@ -38,12 +33,7 @@
           { "name": "Align center", "value": "align-center" },
           { "name": "Align right", "value": "align-right" }
         ], "value": ["eds-block-image"] },
-        { "component": "text", "name": "fileReference", "label": "FileReference" },
-        { "component": "richtext", "name": "displayPopupTitle", "label": "DisplayPopupTitle" },
-        { "component": "richtext", "name": "titleValueFromDAM", "label": "TitleValueFromDAM" },
-        { "component": "text", "name": "isDecorative", "label": "IsDecorative" },
-        { "component": "text", "name": "altValueFromDAM", "label": "AltValueFromDAM" },
-        { "component": "text", "name": "imageCrop", "label": "ImageCrop" }
+        { "component": "text", "name": "fileReference", "label": "FileReference" }
       ]
     }
   ],

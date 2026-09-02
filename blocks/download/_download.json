@@ -1,0 +1,57 @@
+{
+  "definitions": [
+    {
+      "title": "Download",
+      "id": "download",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": {
+              "name": "Download",
+              "model": "download",
+              "filter": "download",
+              "id": "download-section-1",
+              "classes": "eds-block-download",
+              "jcr:title": "Download PDF",
+              "fileReference": "/content/dam/wknd-shared/en/magazine/western-australia/wa-camping-adobe.pdf",
+              "inline": "false",
+              "jcr:description": "<p>Get the Full Story</p>\r\n",
+              "titleFromAsset": "false",
+              "textIsRich": "true",
+              "actionText": "Download PDF",
+              "descriptionFromAsset": "false"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "download",
+      "fields": [
+        { "component": "tab", "label": "General", "name": "tabGeneral" },
+        { "component": "text", "name": "id", "label": "Block ID (unique page anchor, e.g. wknd-about-us-hero)", "valueType": "string", "value": "download-section-1" },
+        { "component": "multiselect", "name": "classes", "label": "CSS Classes (style variants)", "valueType": "string[]", "options": [
+          { "name": "Dark tone", "value": "dark-tone" },
+          { "name": "Compact spacing", "value": "compact" },
+          { "name": "Emphasis tone", "value": "tone-emphasis" },
+          { "name": "Align center", "value": "align-center" },
+          { "name": "Align right", "value": "align-right" }
+        ], "value": ["eds-block-download"] },
+        { "component": "richtext", "name": "jcr:title", "label": "Jcr:title" },
+        { "component": "text", "name": "fileReference", "label": "FileReference" },
+        { "component": "text", "name": "inline", "label": "Inline" },
+        { "component": "richtext", "name": "jcr:description", "label": "Jcr:description" },
+        { "component": "richtext", "name": "titleFromAsset", "label": "TitleFromAsset" },
+        { "component": "richtext", "name": "textIsRich", "label": "TextIsRich" },
+        { "component": "richtext", "name": "actionText", "label": "ActionText" },
+        { "component": "richtext", "name": "descriptionFromAsset", "label": "DescriptionFromAsset" }
+      ]
+    }
+  ],
+  "filters": [
+    { "id": "download", "components": [] }
+  ]
+}

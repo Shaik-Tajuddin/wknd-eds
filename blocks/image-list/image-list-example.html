@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Image list — Universal Editor Demo</title>
+    <style>
+      .image-list {
+        margin: 28px auto;
+        max-width: 1200px;
+        padding: 0 16px;
+      }
+      
+      .image-list .image-list-inner {
+        background: #fff;
+        border-radius: 10px;
+        padding: 24px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 5%);
+      }
+      
+      .image-list .image-list-title h2 {
+        margin: 0 0 10px;
+        font-size: 1.6rem;
+        color: #0f172a;
+      }
+      
+      .image-list .image-list-text p {
+        color: #475569;
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+      
+      .image-list .image-list-cta {
+        margin-top: 16px;
+      }
+      
+      .image-list .image-list-cta a.brand-cta {
+        display: inline-block;
+        background: #f97316;
+        color: #fff;
+        font-weight: 700;
+        padding: 10px 18px;
+        border-radius: 6px;
+        text-decoration: none;
+      }
+      
+      .image-list.image-list-align-center {
+        text-align: center;
+      }
+      
+      .image-list.image-list-tone-emphasis .image-list-inner {
+        background: #0f172a;
+        color: #fff;
+        border-color: #334155;
+      }
+      
+      .image-list.image-list-tone-emphasis .image-list-title h2 {
+        color: #fff;
+      }
+      
+      .image-list.image-list-tone-emphasis .image-list-text p {
+        color: #cbd5e1;
+      }
+      
+    </style>
+  </head>
+  <body style="font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; padding:24px; background:#f8fafc;">
+    <main style="max-width:960px; margin:0 auto;">
+      <div class="block-example-variant-section" style="margin-bottom:32px; background:#fff; padding:24px; border-radius:8px; border:1px solid #e2e8f0; box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+        <h2 style="font-size:1.2rem; font-weight:700; margin-top:0; margin-bottom:4px; color:#0f172a;">Image list Block</h2>
+        <p style="color:#64748b; font-size:0.85rem; margin-top:0; margin-bottom:20px;">JCR Path: <code>/content/wknd/language-masters/en/adventures</code></p>
+        <div class="image-list eds-block-image-list">
+          <div><div>demo-id</div></div>
+          <div><div><p>any</p></div></div>
+          <div><div><p>title</p></div></div>
+          <div><div><p>asc</p></div></div>
+          <div><div><p>1</p></div></div>
+          <div><div><p>tags</p></div></div>
+        </div>
+      </div>
+    </main>
+    <script>
+      (function() {
+        function getText(row) {
+          if (!row) return '';
+          const col = row.querySelector('div');
+          return col ? col.textContent.trim() : '';
+        }
+        function getHtml(row) {
+          if (!row) return '';
+          const col = row.querySelector('div');
+          return col ? col.innerHTML : '';
+        }
+        const block = document.querySelector('.image-list');
+        if (block) {
+          const rows = [...block.children];
+          const config = {
+            id: getText(rows[0]),
+            tagsMatch: getHtml(rows[1]),
+            orderBy: getHtml(rows[2]),
+            sortOrder: getHtml(rows[3]),
+            childDepth: getHtml(rows[4]),
+            listFrom: getHtml(rows[5]),
+          };
+          const inner = document.createElement('div');
+          inner.className = 'image-list-inner';
+          if (config.tagsMatch) {
+            const d = document.createElement('div');
+            d.className = 'image-list-tagsmatch';
+            d.innerHTML = config.tagsMatch;
+            inner.appendChild(d);
+          }
+          if (config.orderBy) {
+            const d = document.createElement('div');
+            d.className = 'image-list-orderby';
+            d.innerHTML = config.orderBy;
+            inner.appendChild(d);
+          }
+          if (config.sortOrder) {
+            const d = document.createElement('div');
+            d.className = 'image-list-sortorder';
+            d.innerHTML = config.sortOrder;
+            inner.appendChild(d);
+          }
+          if (config.childDepth) {
+            const d = document.createElement('div');
+            d.className = 'image-list-childdepth';
+            d.innerHTML = config.childDepth;
+            inner.appendChild(d);
+          }
+          if (config.listFrom) {
+            const d = document.createElement('div');
+            d.className = 'image-list-listfrom';
+            d.innerHTML = config.listFrom;
+            inner.appendChild(d);
+          }
+          block.innerHTML = '';
+          block.appendChild(inner);
+          if (config.id) block.id = config.id;
+        }
+      })();
+    </script>
+  </body>
+</html>

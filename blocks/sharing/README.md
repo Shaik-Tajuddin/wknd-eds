@@ -6,7 +6,7 @@ Derived from AEM Component: `wknd/components/sharing`.
 
 ## 2. JCR Reference Content Path
 - **Content Root:** `/content/wknd/language-masters/en/adventures/ski-touring-mont-blanc`
-- **Sample Page Path:** `/content/wknd/language-masters/en/adventures/ski-touring-mont-blanc`
+- **Sample Page Path:** `/content/wknd/language-masters/en/adventures/riverside-camping-australia`
 
 ## 3. For another AI / LLM
 - **Pick this block when:** The AEM component is `wknd/components/sharing`.

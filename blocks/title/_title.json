@@ -13,8 +13,8 @@
               "filter": "title",
               "id": "title-section-1",
               "classes": "eds-block-title",
-              "jcr:title": "Share this Adventure",
-              "type": "h5"
+              "jcr:title": "WKND Guides",
+              "type": "h2"
             }
           }
         }
