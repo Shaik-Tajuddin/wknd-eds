@@ -19,7 +19,15 @@
     ]
   },
   {
+    "id": "accordion",
+    "components": []
+  },
+  {
     "id": "breadcrumb",
+    "components": []
+  },
+  {
+    "id": "button",
     "components": []
   },
   {
@@ -52,7 +60,27 @@
     "components": []
   },
   {
+    "id": "download",
+    "components": []
+  },
+  {
+    "id": "experiencefragment",
+    "components": []
+  },
+  {
+    "id": "image-list",
+    "components": []
+  },
+  {
     "id": "image",
+    "components": []
+  },
+  {
+    "id": "list",
+    "components": []
+  },
+  {
+    "id": "separator",
     "components": []
   },
   {
@@ -61,6 +89,14 @@
   },
   {
     "id": "tabs",
+    "components": []
+  },
+  {
+    "id": "teaser",
+    "components": []
+  },
+  {
+    "id": "text",
     "components": []
   },
   {
