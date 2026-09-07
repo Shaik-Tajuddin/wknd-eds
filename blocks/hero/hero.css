@@ -1,37 +1,40 @@
-.hero-container .hero-wrapper {
-  max-width: unset;
+.hero-wrapper {
   padding: 0;
+  margin: 0;
+  width: 100%;
 }
 
 .hero {
+  display: grid;
+  grid-template-columns: 1fr;
   position: relative;
+  overflow: hidden;
+  background-color: var(--background-color, #0f1117);
+  color: var(--text-color, #ffffff);
+}
+
+@media (min-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    min-height: 600px;
+  }
+}
+
+.hero .hero-content {
   padding: 40px 24px;
-  min-height: 300px;
+  z-index: 2;
 }
 
-.hero h1 {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-  color: var(--background-color);
+.hero .hero-title {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  font-weight: 700;
 }
 
-.hero picture {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  object-fit: cover;
-  box-sizing: border-box;
-}
-
-.hero img {
-  object-fit: cover;
+.hero .hero-image-wrapper img {
   width: 100%;
   height: 100%;
-}
-
-@media (width >= 900px) {
-  .hero {
-    padding: 40px 32px;
-  }
+  object-fit: cover;
 }
