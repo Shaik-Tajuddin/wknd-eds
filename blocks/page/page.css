@@ -1,0 +1,29 @@
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.page .page-title {
+  font-family: Asar, 'Source Sans Pro', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #20232a;
+  margin: 0 0 1rem;
+}
+
+.page .page-description {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1.125rem;
+  font-weight: 300;
+  line-height: 1.6;
+  color: #4b4b4b;
+  margin: 0;
+}
+
+@media (width >= 600px) {
+  .page { padding: 3rem 2rem; }
+  .page .page-title { font-size: 3.5rem; }
+  .page .page-description { font-size: 1.25rem; }
+}

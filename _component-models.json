@@ -1,0 +1,19 @@
+[
+  {
+    "id": "page",
+    "fields": [
+      {
+        "component": "text",
+        "name": "title",
+        "label": "Title",
+        "valueType": "string"
+      },
+      {
+        "component": "richtext",
+        "name": "text",
+        "label": "Body",
+        "valueType": "string"
+      }
+    ]
+  }
+]
