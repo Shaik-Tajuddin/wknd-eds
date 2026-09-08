@@ -3,7 +3,7 @@
   flex-wrap: wrap;
   gap: 4rem;
   padding: 0;
-  margin: 2rem 0 4rem 0;
+  margin: 2rem 0 4rem;
   list-style: none;
 }
 
@@ -23,7 +23,7 @@
   height: 164px;
   border-radius: 50%;
   overflow: hidden;
-  margin: 0 auto 1.25rem auto;
+  margin: 0 auto 1.25rem;
   background: #f0f0f0;
   display: flex;
   align-items: center;
@@ -47,7 +47,7 @@
 }
 
 .cards-card-title {
-  margin: 0 0 0.35rem 0;
+  margin: 0 0 0.35rem;
   font-family: Georgia, 'Times New Roman', serif;
   font-size: 1.5rem;
   font-weight: 400;
@@ -56,7 +56,7 @@
 }
 
 .cards-card-role {
-  margin: 0 0 1rem 0;
+  margin: 0 0 1rem;
   font-family: var(--body-font-family, 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
   font-size: 0.75rem;
   font-weight: 700;
@@ -79,7 +79,7 @@
   width: 36px;
   height: 36px;
   background-color: #202020;
-  color: #ffffff;
+  color: #fff;
   border-radius: 0;
   text-decoration: none;
   transition: background-color 0.2s ease, transform 0.1s ease;
@@ -93,5 +93,5 @@
 .cards-social-btn svg {
   width: 16px;
   height: 16px;
-  fill: currentColor;
+  fill: currentcolor;
 }
