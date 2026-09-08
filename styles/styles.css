@@ -358,7 +358,7 @@ main p[data-richtext-component="text"] i {
   font-style: italic;
   font-size: 1.125rem;
   line-height: 1.7;
-  color: #555555;
+  color: #555;
   display: block;
   margin-bottom: 2rem;
   max-width: 850px;
@@ -371,7 +371,7 @@ main h1 {
   font-size: 2.75rem;
   font-weight: 400;
   color: #202020;
-  margin: 2.5rem 0 1.5rem 0;
+  margin: 2.5rem 0 1.5rem;
 }
 
 main h2#our-contributors,
@@ -380,7 +380,7 @@ main h2 {
   font-size: 2rem;
   font-weight: 400;
   color: #202020;
-  margin: 2.5rem 0 0.5rem 0;
+  margin: 2.5rem 0 0.5rem;
   position: relative;
 }
 
@@ -394,14 +394,14 @@ main h2[id*="contributor"]::after {
   margin-top: 10px;
 }
 
-main p em,
-main em {
+main em,
+main p em{
   font-family: Georgia, 'Times New Roman', serif;
   font-style: italic;
   font-size: 1.05rem;
   color: #202020;
   display: inline-block;
-  margin: 0.5rem 0 1rem 0;
+  margin: 0.5rem 0 1rem;
   max-width: 800px;
   line-height: 1.6;
 }

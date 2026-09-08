@@ -1,13 +1,13 @@
 export default function decorate(block) {
   const rows = [...block.children];
-  block.textContent = '';
-  const h1 = document.createElement('h1');
-  h1.textContent = (rows[0]?.textContent || '').trim() || document.title;
-  block.append(h1);
-  const sub = (rows[1]?.textContent || '').trim();
-  if (sub) {
-    const h2 = document.createElement('h2');
-    h2.textContent = sub;
-    block.append(h2);
+  const pictureRow = rows.find((row) => row.querySelector('picture, img'));
+  const textRow = rows.find((row) => row.querySelector('h1, h2, p, a')) || rows[1];
+
+  if (pictureRow) pictureRow.classList.add('hero-image-wrapper');
+  if (textRow) {
+    textRow.classList.add('hero-content');
+    textRow.querySelectorAll('a').forEach((a) => a.classList.add('button', 'primary'));
   }
+  block.dataset.aueType = 'component';
+  block.dataset.aueModel = 'hero';
 }
