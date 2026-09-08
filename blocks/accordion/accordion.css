@@ -1,0 +1,55 @@
+.accordion details {
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.accordion summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion summary::after {
+  content: '+';
+  font-size: 1.4rem;
+  font-weight: 300;
+  color: #202020;
+  flex-shrink: 0;
+}
+
+.accordion details[open] summary::after {
+  content: '–';
+}
+
+.accordion .accordion-panel {
+  padding: 0 0 1.25rem;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #404040;
+}
+
+.accordion .accordion-panel p {
+  margin: 0 0 0.75rem;
+}
+
+.accordion .accordion-panel p:last-child {
+  margin-bottom: 0;
+}
+
+/* Match WKND reference FAQ accordion typography */
+.accordion summary {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.95rem;
+}
