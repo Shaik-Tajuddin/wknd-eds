@@ -323,3 +323,170 @@ main .section.highlight {
   margin: 0;
   padding: 40px 0;
 }
+
+
+/* WKND Parity Headings & Typography */
+main h1#about-us {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: #202020;
+  margin: 2.5rem 0 1rem;
+  letter-spacing: -0.02em;
+}
+
+main h2#our-contributors {
+  position: relative;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-weight: 700;
+  color: #202020;
+  margin: 3rem 0 1rem;
+  padding-bottom: 0.75rem;
+}
+
+main h2#our-contributors::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 4px;
+  background-color: #ffea00;
+  border-radius: 2px;
+}
+
+main p[data-richtext-component="text"] i {
+  font-style: italic;
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #555555;
+  display: block;
+  margin-bottom: 2rem;
+  max-width: 850px;
+}
+
+/* --- WKND About Us Parity --- */
+main h1#about-us,
+main h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 2.75rem;
+  font-weight: 400;
+  color: #202020;
+  margin: 2.5rem 0 1.5rem 0;
+}
+
+main h2#our-contributors,
+main h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 2rem;
+  font-weight: 400;
+  color: #202020;
+  margin: 2.5rem 0 0.5rem 0;
+  position: relative;
+}
+
+main h2#our-contributors::after,
+main h2[id*="contributor"]::after {
+  content: '';
+  display: block;
+  width: 65px;
+  height: 3px;
+  background-color: #ffea00;
+  margin-top: 10px;
+}
+
+main p em,
+main em {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 1.05rem;
+  color: #202020;
+  display: inline-block;
+  margin: 0.5rem 0 1rem 0;
+  max-width: 800px;
+  line-height: 1.6;
+}
+
+
+/* --- WKND Sign In parity --- */
+main h1#sign-in::after {
+  content: '';
+  display: block;
+  width: 65px;
+  height: 3px;
+  background-color: #ffea00;
+  margin-top: 10px;
+}
+
+main:has(h1#sign-in) .section > div {
+  max-width: 560px;
+  margin-left: 32px;
+  margin-right: auto;
+}
+
+main:has(h1#sign-in) h3#welcome-back {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  font-size: 1.5rem;
+  margin: 0.5rem 0 1.5rem;
+}
+
+main:has(h1#sign-in) .signin-field {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  box-sizing: border-box;
+  border: 1px solid #c8c8c8;
+  padding: 0.85rem 1rem;
+  margin: 0.75rem 0;
+  color: #9a9a9a;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #fff;
+}
+
+main:has(h1#sign-in) .signin-forgot,
+main:has(h1#sign-in) p:has(a[href="#"]) {
+  margin: 0.75rem 0 1.25rem;
+}
+
+main:has(h1#sign-in) .signin-forgot a,
+main:has(h1#sign-in) a[href="#"]:not(.button) {
+  color: #3b63fb;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+main:has(h1#sign-in) a.button.primary,
+main:has(h1#sign-in) p > strong > a[title="Sign In"],
+main:has(h1#sign-in) a[title="Sign In"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 140px;
+  border-radius: 0;
+  border: none;
+  background-color: #ffea00;
+  color: #202020 !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+}
+
+main:has(h1#sign-in) a.button.primary:hover,
+main:has(h1#sign-in) a[title="Sign In"]:hover {
+  background-color: #ffe100;
+  color: #202020 !important;
+}
+
+main:has(h1#sign-in) .section > div::after {
+  content: '';
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  border-bottom: 1px solid #d8d8d8;
+  margin-top: 2rem;
+}

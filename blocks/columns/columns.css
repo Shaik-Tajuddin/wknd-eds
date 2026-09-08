@@ -1,33 +1,30 @@
 .columns > div {
-  display: flex;
-  flex-direction: column;
-}
-
-.columns img {
-  width: 100%;
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
 }
 
 .columns > div > div {
-  order: 1;
+  min-width: 0;
 }
 
-.columns > div > .columns-img-col {
-  order: 0;
+.columns p {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
-.columns > div > .columns-img-col img {
-  display: block;
+.columns p:last-child {
+  margin-bottom: 0;
+}
+
+.columns i {
+  color: #4b4b4b;
 }
 
 @media (width >= 900px) {
   .columns > div {
-    align-items: center;
-    flex-direction: unset;
-    gap: 24px;
-  }
-
-  .columns > div > div {
-    flex: 1;
-    order: unset;
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    gap: 2rem;
   }
 }
