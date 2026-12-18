@@ -47,10 +47,10 @@
         "image",
         "button",
         "title",
-        "hero",
+        "fragment",
         "cards",
         "columns",
-        "fragment"
+        "hero"
       ]
     }
   ]
