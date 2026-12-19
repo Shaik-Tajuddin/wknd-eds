@@ -12,16 +12,32 @@
       "image",
       "button",
       "title",
-      "fragment",
+      "hero",
       "cards",
       "columns",
-      "hero"
+      "fragment",
+      "breadcrumb"
     ]
   },
   {
     "id": "cards",
     "components": [
-      "cards-item"
+      "card"
+    ]
+  },
+  {
+    "id": "columns",
+    "components": [
+      "column"
+    ]
+  },
+  {
+    "id": "column",
+    "components": [
+      "text",
+      "image",
+      "button",
+      "title"
     ]
   }
 ]

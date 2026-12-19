@@ -1,3 +1,157 @@
-.columns-wrapper { width: 100%; }
-.columns { display: block; }
-.columns .columns-row { margin: 0 0 1rem; }
+/* Autonomous parity fix for block: columns */
+.columns {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 32px 24px;
+}
+
+.columns > div {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.columns img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.columns h1, .columns h2, .columns h3 {
+  margin: 0 0 12px;
+  color: var(--text-color, #1a1a1a);
+  font-family: var(--heading-font-family, inherit);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.columns h1 {
+  margin: 27px 0 13.5px;
+}
+
+.columns h4,
+.columns h5 {
+  margin: 21px 0;
+  font-size: 16px;
+  line-height: 24px;
+  text-transform: uppercase;
+}
+
+.columns h5 {
+  font-size: 14px;
+}
+
+.columns p {
+  margin: 0 0 13.5px;
+  line-height: 2.5;
+  color: var(--text-color, #202020);
+  text-align: justify;
+}
+
+.columns blockquote {
+  margin: 18px 0 36px;
+  padding: 32px;
+  background-color: #ebebeb;
+  font-family: var(--heading-font-family, inherit);
+  font-size: 36px;
+  line-height: 1.5;
+}
+
+.columns h2 {
+  margin: 0 0 4px;
+  padding-top: 8px;
+  font-size: 24px;
+}
+
+.columns h2 + p {
+  font-size: 12px;
+  line-height: 30px;
+  color: #696969;
+  text-transform: uppercase;
+}
+
+/* The author's picture sits small beside their name, which comes right after it. */
+.columns p:has(> picture:only-child):has(+ h2) {
+  float: left;
+  margin: 7px 25px 0 0;
+}
+
+.columns p:has(> picture:only-child):has(+ h2) img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.columns p.button-wrapper {
+  display: inline-block;
+  margin: 0 4px 0 0;
+}
+
+.columns ul {
+  margin: 18px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.columns ul li {
+  margin: 0 0 18px;
+  border-left: 2px solid #ebebeb;
+}
+
+.columns ul a {
+  display: block;
+  padding: 8px 16px;
+  color: var(--text-color, #202020);
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.columns a.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 14px;
+  background-color: var(--text-color, #202020);
+  color: #ebebeb;
+  text-decoration: none;
+  text-transform: uppercase;
+  border-radius: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.columns a.button:hover {
+  background-color: var(--dark-color, #505050);
+}
+
+@media (width >= 768px) {
+  .columns > div {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+/* An article with a side list: stacked on tablets, then 8 to 3 side by side, as on the source. */
+@media (width >= 768px) and (width <= 1023px) {
+  .columns.columns-2-cols > div {
+    flex-direction: column;
+  }
+}
+
+@media (width >= 1024px) {
+  .columns.columns-2-cols > div {
+    gap: 96px;
+  }
+
+  .columns.columns-2-cols > div > div:first-child {
+    flex: 8 1 0;
+  }
+
+  .columns.columns-2-cols > div > div:last-child {
+    flex: 3 1 0;
+  }
+}
