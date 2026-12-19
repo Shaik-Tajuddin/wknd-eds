@@ -1,0 +1,8 @@
+{
+  "mappings": [
+    "/content/wknd-eds/:/"
+  ],
+  "includes": [
+    "/content/wknd-eds/"
+  ]
+}
