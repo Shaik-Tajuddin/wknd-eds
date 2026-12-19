@@ -1,0 +1,15 @@
+.breadcrumb ol,
+.breadcrumb ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.breadcrumb li + li::before {
+  content: '/';
+  margin-right: 0.5em;
+  opacity: 0.6;
+}
